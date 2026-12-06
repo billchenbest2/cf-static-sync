@@ -1,8 +1,8 @@
 {
   "activityKey": "uniopen_icash_pay_4pct",
   "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2371",
-  "updatedAt": "2026-12-06T05:04:16.824Z",
-  "lastCheckedAt": "2026-12-06T05:04:16.824Z",
+  "updatedAt": "2026-12-06T14:57:07.731Z",
+  "lastCheckedAt": "2026-12-06T14:57:07.731Z",
   "fullMonths": {
     "7": {
       "year": 2026,
@@ -23,12 +23,16 @@
     "11": {
       "year": 2026,
       "at": "2026/11/6 20:00"
+    },
+    "12": {
+      "year": 2026,
+      "at": "2026/12/6 22:30"
     }
   },
   "current": {
     "year": 2026,
     "month": 12,
-    "full": false,
-    "at": null
+    "full": true,
+    "at": "2026/12/6 22:30"
   }
 }
