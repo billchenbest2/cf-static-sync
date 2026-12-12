@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:32:06.260Z",
+  "updatedAt": "2026-12-12T09:35:10.487Z",
   "sourceUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html",
   "merchants": [
     {
@@ -801,6 +801,25 @@
       ]
     },
     {
+      "name": "CLARINS",
+      "keywords": [
+        "CLARINS"
+      ],
+      "offers": [
+        {
+          "categoryId": "fashion",
+          "categoryName": "脆時尚",
+          "period": "2026/12/16～2026/12/31",
+          "offerText": "最高6%",
+          "noticeText": "LINE Pay支付\n 單筆最高300點",
+          "limitText": "最高300點",
+          "limitPeriod": "每筆",
+          "ratePercent": 6,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_clarins"
+        }
+      ]
+    },
+    {
       "name": "Sisley",
       "keywords": [
         "Sisley"
@@ -1561,63 +1580,6 @@
       ]
     },
     {
-      "name": "Verve",
-      "keywords": [
-        "Verve"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/11/1～2026/11/30",
-          "offerText": "最高85折+LINE POINTS 5%",
-          "noticeText": "Visa卡\n 每人每月上限300點",
-          "limitText": "上限300點",
-          "limitPeriod": "每月",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_verve"
-        }
-      ]
-    },
-    {
-      "name": "FUNTE",
-      "keywords": [
-        "FUNTE"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/11/1～2026/11/30",
-          "offerText": "LINE POINTS 5%",
-          "noticeText": "Visa卡\n 每人每月上限600點",
-          "limitText": "上限600點",
-          "limitPeriod": "每月",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_funte"
-        }
-      ]
-    },
-    {
-      "name": "綠綠好日",
-      "keywords": [
-        "綠綠好日"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/11/1～2026/11/30",
-          "offerText": "現折NT500元+ LINE POINTS 5%",
-          "noticeText": "Visa卡\n 每人每月上限600點",
-          "limitText": "上限600點",
-          "limitPeriod": "每月",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_havegreendays"
-        }
-      ]
-    },
-    {
       "name": "購精彩",
       "keywords": [
         "購精彩"
@@ -2225,44 +2187,6 @@
           "limitPeriod": null,
           "ratePercent": 25,
           "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/d51d21d6-a185-4b3e-90b5-c22310f98f33"
-        }
-      ]
-    },
-    {
-      "name": "韓國OLIVE YOUNG",
-      "keywords": [
-        "韓國OLIVE YOUNG"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/11/29~2026/12/5",
-          "offerText": "最高15%",
-          "noticeText": "Visa卡\n LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 15,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/aa04edb1-372d-44a2-a24b-ceccf8885130"
-        }
-      ]
-    },
-    {
-      "name": "OLIVE YOUNG Global\n線上購物",
-      "keywords": [
-        "OLIVE YOUNG Global\n線上購物"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/11/29~2026/12/5",
-          "offerText": "最高10%",
-          "noticeText": "Visa卡\n LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 10,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/9df4110a-5a1c-4182-8763-30b575c63901"
         }
       ]
     },
