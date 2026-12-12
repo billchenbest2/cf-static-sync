@@ -8,9 +8,6 @@ import {
   parseUnicardHtml,
   parseCtbcLinepayHtml,
   parseHsbcHtml,
-  parseUbotHtml,
-  resolveUbotHtmlUrl,
-  UBOT_CARD_URL,
   parseTableMiles,
   parseCathayAirmilesModel,
   parseOpenpointMiles,
@@ -58,7 +55,6 @@ const SOURCES = {
   ctbcLinepay:
     'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html',
   hsbc: 'https://www.hsbc.com.tw/credit-cards/products/liveplus/',
-  ubot: UBOT_CARD_URL,
   taishinMiles:
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vTWMlf7b4nsU3YseeBEM9HQHBLYd5wL0YueDuI9uJP5yIsduWVcxYeq8zUyJFOTdsUdGJLVlS94yLjw/pubhtml/sheet?headers=false&gid=1389283058',
   cathayMiles:
@@ -150,8 +146,8 @@ async function runCrawler() {
   const hsbc = await crawlHsbc();
   await writeJson('cards/builtin/hsbc/data.json', hsbc);
 
-  const ubot = await crawlUbot();
-  await writeJson('cards/builtin/ubot/data.json', ubot);
+  // ubot (聯邦賴點卡): crawl disabled — official site often times out from Actions;
+  // maintain cards/builtin/ubot/data.json manually.
 
   try {
     const cathayAsiaMiles = await crawlCathayAsiaMiles();
@@ -559,14 +555,6 @@ async function crawlHsbcTravel() {
   if (out._crawlerWarnings?.length) {
     console.log(`hsbc travel warnings: ${out._crawlerWarnings.join('; ')}`);
   }
-  return out;
-}
-
-async function crawlUbot() {
-  const html = await fetchText(resolveUbotHtmlUrl(SOURCES.ubot));
-  const out = parseUbotHtml(html);
-  const errors = validateParsedOutput('ubot', out);
-  if (errors.length) throw new Error(`ubot validation failed: ${errors.join('; ')}`);
   return out;
 }
 

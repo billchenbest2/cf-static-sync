@@ -23,7 +23,6 @@ const OUTPUT_FILES = [
   'cards/builtin/hsbc/data.json',
   'cards/builtin/hsbcTravel/data.json',
   'cards/builtin/ctbcCal/data.json',
-  'cards/builtin/ubot/data.json',
   'miles_data/taishin_miles_data.json',
   'miles_data/esun_miles_data.json',
   'miles_data/cathay_miles_data.json',
