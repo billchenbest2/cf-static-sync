@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parse711ServicesFromXml } from './services.mjs';
+import { mergeServiceIds, parse711ServicesFromXml } from './services.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../..');
@@ -63,8 +63,17 @@ function parseStoresXml(xml, city, town) {
     const lat = parseFloat(tag(chunk, 'Y')) / 1e6;
     const lng = parseFloat(tag(chunk, 'X')) / 1e6;
     if (!code || !Number.isFinite(lat) || !Number.isFinite(lng)) continue;
-    const services = parse711ServicesFromXml(chunk);
-    const hours = services.includes('open_24h') ? '24小時' : tag(chunk, 'StoreOpenTime') || undefined;
+    let services = parse711ServicesFromXml(chunk);
+    const opTime = tag(chunk, 'OP_TIME');
+    const is24h = /^24\s*H$/i.test(opTime);
+    if (opTime) {
+      services = services.filter((id) => id !== 'open_24h');
+      if (is24h) services = mergeServiceIds([...services, 'open_24h']);
+    }
+    const closedDays = tag(chunk, 'OP_DAY').replace(/^[、,\s]+/, '');
+    const hours = is24h
+      ? '24小時'
+      : [opTime, closedDays].filter(Boolean).join('；') || (services.includes('open_24h') ? '24小時' : undefined);
     const imageTitle = tag(chunk, 'StoreImageTitle') || '';
     list.push({
       storeId: `711_${code}`,

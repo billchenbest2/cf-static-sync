@@ -69,9 +69,7 @@ const SEVEN_TITLE_MAP = {
   '04座位區': 'rest_area',
   '05ibon WiFi': 'wifi',
   '06思樂冰': 'slurpee',
-  '07OPEN! STORE': 'open_24h',
   '08寵物生活專區': 'pet',
-  '09OPEN! PLAZA專櫃': 'open_24h',
   '11千禧血壓站': 'health',
   '12行動電源租賃': 'power_rental',
   '13生鮮蔬菜': 'fresh_food',
@@ -85,7 +83,6 @@ const SEVEN_TITLE_MAP = {
   '21現萃茶': 'tea',
   '22現蒸地瓜': 'hot_food',
   '24雪淋霜霜淇淋': 'ice_cream_snow',
-  '25OPEN!兒童閱覽室': 'open_24h',
   '2821TOGO': 'hot_food',
   '29聖娜麵包': 'hot_food',
   '30不可思議咖啡': 'coffee',
@@ -136,8 +133,7 @@ const SEVEN_XML_FLAGS = {
   isParking: 'parking',
   isHealthStations: 'health',
   isMuji: 'muji',
-  isStarBucks: 'starbucks',
-  isOpenStore: 'open_24h'
+  isStarBucks: 'starbucks'
 };
 
 /** Family `all` token -> service id (case-insensitive). */
