@@ -2,10 +2,10 @@
   "mode": "preview",
   "outputRoot": "/home/runner/work/cf-static-sync/cf-static-sync/data/cardswitch",
   "updated": [
-    "cards/builtin/cathay/data.json",
     "data-versions.json"
   ],
   "unchanged": [
+    "cards/builtin/cathay/data.json",
     "cards/builtin/taishin/data.json",
     "cards/builtin/esun/data.json",
     "cards/builtin/ctbcLinepay/data.json",
@@ -23,5 +23,5 @@
     "miles_data/hsbc_miles_data.json"
   ],
   "skipped": [],
-  "finishedAt": "2026-12-19T09:10:28.329Z"
+  "finishedAt": "2026-12-19T21:19:16.829Z"
 }
