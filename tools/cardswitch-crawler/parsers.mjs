@@ -156,6 +156,24 @@ function isNoiseItemText(text) {
   return false;
 }
 
+/** Tooltip (itemContent) lists like "A | B | C" — e.g. hotels under a designated hotel group. */
+export function extractCubeSubMerchants(itemContent) {
+  const html = decodeHtmlLike(itemContent);
+  if (!html.includes('|')) return [];
+  const names = [];
+  for (const chunk of html.split(/<\/li>|<\/p>|<br\s*\/?>|\n/i)) {
+    const line = chunk
+      .replace(/<b[^>]*>[\s\S]*?<\/b>\s*[:\uff1a]?/gi, ' ')
+      .replace(/<[^>]+>/g, ' ');
+    for (const part of line.split('|')) {
+      const name = normalizePlainText(part).replace(/^[^|:\uff1a]{1,8}\s*[:\uff1a]\s*/, '');
+      if (!name || name.length > 30 || /[\uff0c\uff1b,]/.test(name)) continue;
+      if (!names.includes(name)) names.push(name);
+    }
+  }
+  return names.length >= 2 ? names : [];
+}
+
 function extractCubeItems(node, today) {
   const items = [];
   const planDefault = extractPlanDefaultPercent(node?.mainTitle);
@@ -199,6 +217,9 @@ function extractCubeItems(node, today) {
           if (today.getTime() > activePeriod.end.getTime()) continue;
         }
         items.push({ text, percent: currentPercent || '', period: activePeriodStr || '' });
+        for (const sub of extractCubeSubMerchants(inner[ik]?.itemContent)) {
+          if (sub !== text) items.push({ text: sub, percent: currentPercent || '', period: activePeriodStr || '' });
+        }
       }
     }
   }

@@ -13,6 +13,7 @@ import {
   parseCathayAirmilesModel,
   parseCubeModel,
   mergeCubeWithLegacy,
+  extractCubeSubMerchants,
   extractPlanDefaultPercent,
   normalizeCtbcOfferPeriod,
   parseCtbcLinepayHtml,
@@ -65,6 +66,13 @@ function readRepoJson(relPath) {
 }
 
 describe('crawler parsers — fixture tests', () => {
+  it('cube tooltip: splits hotel-group lists and drops region labels', () => {
+    const html = '<ol><li><b>North</b>\uff1aHotel A | Hotel B (Taipei)</li>\r\n<li><b>South</b>\uff1aHotel C</li></ol>';
+    assert.deepEqual(extractCubeSubMerchants(html), ['Hotel A', 'Hotel B (Taipei)', 'Hotel C']);
+    assert.deepEqual(extractCubeSubMerchants('<p>X | Y | Z</p>'), ['X', 'Y', 'Z']);
+    assert.deepEqual(extractCubeSubMerchants('<p>\u9650\u8a02\u623f\uff0c\u4e0d\u542b\u5957\u7968\u3002</p>'), []);
+  });
+
   it('cube merge: keeps current-period rows while the new list is not yet active', () => {
     const cur = ['A', '2%', 'P: 2026/7/1~2026/12/31'];
     const old = ['B', '2%', 'P: 2026/1/1~2026/6/30'];
