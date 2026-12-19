@@ -2039,7 +2039,23 @@ export function readUpdatedAt(data) {
   return String(data.updatedAt || data.updated_at || data.lastUpdated || '').trim();
 }
 
-export function mergeCubeWithLegacy(parsed, legacy = {}) {
+function cubeRowPeriodRange(row) {
+  const text = Array.isArray(row) ? row.map((v) => String(v ?? '')).join(' ') : String(row?.period || '');
+  const dates = text.match(/\d{4}\/\d{1,2}\/\d{1,2}/g) || [];
+  if (dates.length < 2) return null;
+  const toTime = (s) => {
+    const [y, m, d] = s.split('/').map((v) => Number.parseInt(v, 10));
+    return Date.UTC(y, m - 1, d);
+  };
+  return { start: toTime(dates[0]), end: toTime(dates[dates.length - 1]) };
+}
+
+function taipeiDayTime(now) {
+  const t = new Date(now.getTime() + 8 * 3600 * 1000);
+  return Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate());
+}
+
+export function mergeCubeWithLegacy(parsed, legacy = {}, now = new Date()) {
   const out = {
     ...legacy,
     ...parsed,
@@ -2050,6 +2066,20 @@ export function mergeCubeWithLegacy(parsed, legacy = {}) {
   };
   if (legacy.linepay) out.linepay = legacy.linepay;
   if (!out.linepay) out.linepay = [['LINE Pay']];
+
+  // Cube publishes next-period lists ~2 weeks early; keep current-period rows until they expire.
+  const today = taipeiDayTime(now);
+  const isActive = (row) => {
+    const r = cubeRowPeriodRange(row);
+    return !r || (r.start <= today && today <= r.end);
+  };
+  for (const [key, list] of Object.entries(parsed)) {
+    if (key === 'linepay' || !Array.isArray(list) || !Array.isArray(legacy[key])) continue;
+    if (list.some(isActive)) continue;
+    const seen = new Set(list.map((row) => JSON.stringify(row)));
+    const carry = legacy[key].filter((row) => cubeRowPeriodRange(row) && isActive(row) && !seen.has(JSON.stringify(row)));
+    if (carry.length) out[key] = [...carry, ...list];
+  }
   return out;
 }
 

@@ -12,6 +12,7 @@ import {
   parseTableMiles,
   parseCathayAirmilesModel,
   parseCubeModel,
+  mergeCubeWithLegacy,
   extractPlanDefaultPercent,
   normalizeCtbcOfferPeriod,
   parseCtbcLinepayHtml,
@@ -64,6 +65,19 @@ function readRepoJson(relPath) {
 }
 
 describe('crawler parsers — fixture tests', () => {
+  it('cube merge: keeps current-period rows while the new list is not yet active', () => {
+    const cur = ['A', '2%', 'P: 2026/7/1~2026/12/31'];
+    const old = ['B', '2%', 'P: 2026/1/1~2026/6/30'];
+    const next = ['A', '3%', 'P: 2027/1/1~2027/6/30'];
+    const legacy = { fun: [cur, old], select: [cur] };
+    const parsed = { fun: [next], select: [cur] };
+    const dec = mergeCubeWithLegacy(parsed, legacy, new Date('2026-12-19T04:00:00Z'));
+    assert.deepEqual(dec.fun, [cur, next]);
+    assert.deepEqual(dec.select, [cur]);
+    const jan = mergeCubeWithLegacy(parsed, dec, new Date('2027-01-01T01:00:00Z'));
+    assert.deepEqual(jan.fun, [next]);
+  });
+
   it('hsbc: expands parenthesized brand lists (no broken names)', () => {
     const html = readFixture('hsbc-merchants-snippet.html');
     const merchants = parseHsbcMerchants(html);
