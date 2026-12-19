@@ -72,17 +72,28 @@ export async function fetchAllOkStores(options = {}) {
   const cacheOnly = process.env.CVS_OK_CACHE_ONLY === '1';
   fs.mkdirSync(RAW_DIR, { recursive: true });
   const snap = path.join(RAW_DIR, 'ok-stores.json');
-  if (cacheOnly) {
-    if (!fs.existsSync(snap)) throw new Error('CVS_OK_CACHE_ONLY=1 but ok-stores.json missing');
+  const readSnap = () => {
     const data = JSON.parse(fs.readFileSync(snap, 'utf8'));
     return Array.isArray(data) ? data : data.stores || [];
+  };
+  if (cacheOnly) {
+    if (!fs.existsSync(snap)) throw new Error('CVS_OK_CACHE_ONLY=1 but ok-stores.json missing');
+    return readSnap();
   }
 
   const cityFilter = process.env.CVS_OK_CITY
     ? process.env.CVS_OK_CITY.split(',').map((s) => s.trim()).filter(Boolean)
     : null;
 
-  const byStno = await fetchAllOkEcRows({ delayMs, cityFilter });
+  let byStno;
+  try {
+    byStno = await fetchAllOkEcRows({ delayMs, cityFilter });
+  } catch (e) {
+    // A failing OK API must not abort the whole ingest (7-11/FamilyMart/Hi-Life already fetched).
+    if (!fs.existsSync(snap)) throw e;
+    console.log(`::warning::OK Mart fetch failed, using cached ok-stores.json: ${e.message}`);
+    return readSnap();
+  }
   const all = [];
   for (const row of byStno.values()) {
     const s = normalize(row);
