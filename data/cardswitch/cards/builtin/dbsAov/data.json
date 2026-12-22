@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-06T22:39:57.860Z",
+  "updatedAt": "2026-12-22T23:07:31.527Z",
   "card_name": "星展傳說對決聯名卡",
   "sourceUrl": "https://www.dbs.com.tw/personal-zh/cards/dbs-aov/index.html",
   "activity_period": "2026/07/01～2026/12/31",
@@ -518,10 +518,12 @@
       "cap_key": "lifestyle_bonus"
     },
     {
-      "name": "TiktokNEW",
+      "name": "Tiktok",
       "category": "影音充電",
       "keywords": [
-        "TiktokNEW"
+        "Tiktok",
+        "TIKTOK",
+        "TikTok"
       ],
       "type": "lifestyle",
       "note": "生活玩家精選通路最高 10%（1% 無上限 + 9% 加碼月限 500 點）",
@@ -1219,9 +1221,11 @@
       {
         "id": "lifestyle",
         "type": "lifestyle",
-        "name": "TiktokNEW",
+        "name": "Tiktok",
         "keywords": [
-          "TiktokNEW"
+          "Tiktok",
+          "TIKTOK",
+          "TikTok"
         ],
         "totalPct": 10,
         "bonusPct": 9,

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T00:37:17.652Z",
+  "updatedAt": "2026-12-22T23:07:32.915Z",
   "files": {
-    "cards/builtin/cathay/data.json": "2026-12-19T09:10:19.621Z",
+    "cards/builtin/cathay/data.json": "2026-12-22T23:07:23.131Z",
     "cards/builtin/cathayAsiaMiles/data.json": "2026-08-23T03:56:19.601Z",
     "cards/builtin/ctbcCal/data.json": "2026-08-23T03:56:20.134Z",
     "cards/builtin/ctbcLinepay/data.json": "2026-12-12T09:35:10.487Z",
-    "cards/builtin/dbsAov/data.json": "2026-10-06T22:39:57.860Z",
+    "cards/builtin/dbsAov/data.json": "2026-12-22T23:07:31.527Z",
     "cards/builtin/esun/data.json": "2026-08-31T22:51:41.074Z",
     "cards/builtin/esunStarlux/data.json": "2026-08-23T03:56:19.778Z",
     "cards/builtin/hsbc/data.json": "2026-10-15T21:23:40.897Z",
