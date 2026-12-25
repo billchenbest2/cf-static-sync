@@ -2,8 +2,8 @@
  * Fetch icash Pay marketing activities into data/icash-activities.json
  * Usage: node scripts/fetch-icash.mjs
  *
- * Source: https://www.icashpay.com.tw/advertMessage/index/page/N
- * Detail: /advertMessage/view/id/{id}
+ * Source: https://www.icashpay.com.tw/Activity?type=2&page=N  (type=2 = icash Pay; type=1 = icash 2.0 cards)
+ * Detail: /Activity/Detail/{id}
  */
 import fs from 'fs';
 import path from 'path';
@@ -26,7 +26,7 @@ const DATA_DIR = process.env.PAY_DATA_DIR || path.join(ROOT, 'data');
 const OUT_PATH = path.join(DATA_DIR, 'icash-activities.json');
 
 const ORIGIN = 'https://www.icashpay.com.tw';
-const LIST_BASE = `${ORIGIN}/advertMessage/index/page/`;
+const LIST_BASE = `${ORIGIN}/Activity?type=2&page=`;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -107,7 +107,7 @@ function isJunkMerchant(name) {
   const n = String(name || '').trim();
   if (!n || n.length < 2) return true;
   if (/^(https?:|www\.|advertMessage|view|id|\d+)$/i.test(n)) return true;
-  if (/icashpay\.com|\/advertMessage\//i.test(n)) return true;
+  if (/icashpay\.com|\/advertMessage\/|\/Activity\/Detail\//i.test(n)) return true;
   if (/^(repost[-_].*|logo\d*|pic|icon|share|facebook|twitter|instagram|youtube|line)$/i.test(n)) return true;
   if (/圖示|社群|分享|活動內容|注意事項|查詢指定店家/.test(n)) return true;
   if (/^(icash Pay|icash|OPENPOINT|指定店家|TWQR)$/i.test(n)) return true;
@@ -117,7 +117,9 @@ function isJunkMerchant(name) {
 }
 
 function parseDateRange(text) {
-  const s = String(text || '').replace(/\s+/g, ' ');
+  const s = String(text || '')
+    .replace(/\s+/g, ' ')
+    .replace(/(\d)\s+\d{1,2}:\d{2}(?::\d{2})?(?:\s*[ap]m)?/gi, '$1');
   const m = s.match(
     /(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})\s*[－\-~～]\s*(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})/
   );
@@ -150,14 +152,14 @@ function parseDateRange(text) {
 function parseListPage(html) {
   const $ = cheerioLoad(html);
   const items = [];
-  $('a[href*="/advertMessage/view/id/"]').each((_, a) => {
+  $('a[href*="/Activity/Detail/"]').each((_, a) => {
     const $a = $(a);
     const href = $a.attr('href') || '';
-    const id = href.match(/\/id\/(\d+)/)?.[1];
+    const id = href.match(/\/Activity\/Detail\/(\d+)/)?.[1];
     if (!id) return;
-    const card = $a.closest('.post-card, .card-group, .card');
     const title =
-      card.find('h3, h4, .card-title, .title').first().text().replace(/\s+/g, ' ').trim() ||
+      $a.find('.infoBox__name').first().text().replace(/\s+/g, ' ').trim() ||
+      $a.attr('title') ||
       $a.find('img').attr('alt') ||
       '';
     const url = href.startsWith('http') ? href : `${ORIGIN}${href}`;
@@ -289,10 +291,11 @@ function extractMerchants(title, fullText) {
 function parseDetailPage(html, listItem) {
   const $ = cheerioLoad(html);
   $('nav, footer, header, .menu, .footer, .header, script, style').remove();
-  const $main = $('.content-block, .content, main, article, .post-content').first();
+  const $main = $('.articleDetail, .content-block, .content, main, article, .post-content').first();
   const contentEl = $main.length ? $main : $('body');
   const fullText = contentEl.text().replace(/\s+/g, ' ').trim();
-  const pageTitle = $('h1').first().text().trim() || listItem.title;
+  const pageTitle =
+    $('.articleTitle').first().text().replace(/\s+/g, ' ').trim() || listItem.title;
   const dates = parseDateRange(fullText);
   const rewards = extractRewards(pageTitle, fullText);
   const merchants = extractMerchants(pageTitle, fullText);
@@ -434,7 +437,7 @@ async function main() {
 
   const { payload, stats } = finalizeAndSave(OUT_PATH, {
     meta: {
-      source: `${ORIGIN}/advertMessage/index/page/1`,
+      source: `${LIST_BASE}1`,
     },
     activities,
     endedCache,
