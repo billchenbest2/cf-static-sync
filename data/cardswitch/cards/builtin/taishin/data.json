@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:42:24.297Z",
+  "updatedAt": "2026-12-27T01:51:27.839Z",
   "chill": [
     [
       "詹記麻辣火鍋",
@@ -901,6 +901,100 @@
     "start": "2027/01/01",
     "end": "2027/03/31",
     "label": "2027/1/1~2027/3/31"
+  },
+  "sourceCompare": {
+    "primary": "hub",
+    "hubPeriods": {
+      "chill": "2027/1/1~2027/3/31",
+      "campaign": "2026/7/1~2027/12/31"
+    },
+    "legacyPeriods": {
+      "chill": "2026/7/8~2026/12/31",
+      "campaign": "2026/7/1~2027/12/31"
+    },
+    "campaignPeriodsAgree": true,
+    "chillPeriodsAgree": false,
+    "chillComparable": false,
+    "plans": {
+      "pay": {
+        "hub": 19,
+        "legacy": 19,
+        "overlap": 1,
+        "onlyHub": [],
+        "onlyLegacy": []
+      },
+      "day": {
+        "hub": 30,
+        "legacy": 30,
+        "overlap": 1,
+        "onlyHub": [],
+        "onlyLegacy": []
+      },
+      "big": {
+        "hub": 31,
+        "legacy": 31,
+        "overlap": 1,
+        "onlyHub": [],
+        "onlyLegacy": []
+      },
+      "eat": {
+        "hub": 26,
+        "legacy": 27,
+        "overlap": 0.963,
+        "onlyHub": [],
+        "onlyLegacy": [
+          "住宿券"
+        ]
+      },
+      "digital": {
+        "hub": 31,
+        "legacy": 31,
+        "overlap": 1,
+        "onlyHub": [],
+        "onlyLegacy": []
+      },
+      "travel": {
+        "hub": 44,
+        "legacy": 44,
+        "overlap": 1,
+        "onlyHub": [],
+        "onlyLegacy": []
+      }
+    },
+    "chill": {
+      "hub": 99,
+      "legacy": 82,
+      "overlap": 0.645,
+      "onlyHub": [
+        "可不可熟成茶行",
+        "一沐日",
+        "大茗本位製茶堂",
+        "青山-青茶專業製作",
+        "季緣",
+        "路易莎咖啡louisacoffee",
+        "万茶川",
+        "平安京茶事",
+        "akimatchabar",
+        "oriimatcha",
+        "nakamatcha",
+        "壽司郎"
+      ],
+      "onlyLegacy": [
+        "cafeacme",
+        "饗饗inparadise",
+        "nagomi",
+        "apple直營",
+        "studioa",
+        "gopro",
+        "淘寶",
+        "puma",
+        "onitsukatiger",
+        "hoka",
+        "salomon"
+      ]
+    },
+    "mismatch": false,
+    "reason": "chill dates differ, list drift is expected until both pages publish the same period"
   },
   "linepayCoupon": {
     "rate": "0.7%",
