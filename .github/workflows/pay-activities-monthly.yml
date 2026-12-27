@@ -38,28 +38,42 @@ concurrency:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   pipeline:
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
+      - name: Skip delayed GitHub schedule if Cloudflare already ran
+        id: delayed_guard
+        if: github.event_name == 'schedule'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WORKFLOW_FILE: pay-activities-monthly.yml
+          SLOT_MODE: daily
+          SLOT_UTC: "16:30"
+          SLOT_DAY: ""
+        run: echo aW1wb3J0IGZzIGZyb20gJ25vZGU6ZnMnOwpjb25zdCB0b2tlbiA9IHByb2Nlc3MuZW52LkdJVEhVQl9UT0tFTjsKY29uc3QgcmVwbyA9IHByb2Nlc3MuZW52LkdJVEhVQl9SRVBPU0lUT1JZOwpjb25zdCB3b3JrZmxvdyA9IHByb2Nlc3MuZW52LldPUktGTE9XX0ZJTEU7CmNvbnN0IG1vZGUgPSBwcm9jZXNzLmVudi5TTE9UX01PREU7CmNvbnN0IHNsb3RVdGMgPSBwcm9jZXNzLmVudi5TTE9UX1VUQyB8fCAnJzsKY29uc3Qgc2xvdERheSA9IE51bWJlcihwcm9jZXNzLmVudi5TTE9UX0RBWSB8fCAwKTsKY29uc3QgY3VycmVudCA9IE51bWJlcihwcm9jZXNzLmVudi5HSVRIVUJfUlVOX0lEIHx8IDApOwpjb25zdCBub3cgPSBuZXcgRGF0ZSgpOwpsZXQgc2xvdDsKaWYgKG1vZGUgPT09ICdldmVyeTNoJykgewogIGNvbnN0IGhvdXIgPSBub3cuZ2V0VVRDSG91cnMoKTsKICBzbG90ID0gbmV3IERhdGUoRGF0ZS5VVEMobm93LmdldFVUQ0Z1bGxZZWFyKCksIG5vdy5nZXRVVENNb250aCgpLCBub3cuZ2V0VVRDRGF0ZSgpLCBob3VyIC0gKGhvdXIgJSAzKSwgMCwgMCkpOwp9IGVsc2UgaWYgKG1vZGUgPT09ICd3ZWVrbHknKSB7CiAgY29uc3QgW2hoLCBtbV0gPSBzbG90VXRjLnNwbGl0KCc6JykubWFwKE51bWJlcik7CiAgc2xvdCA9IG5ldyBEYXRlKERhdGUuVVRDKG5vdy5nZXRVVENGdWxsWWVhcigpLCBub3cuZ2V0VVRDTW9udGgoKSwgbm93LmdldFVUQ0RhdGUoKSwgaGgsIG1tLCAwKSk7CiAgY29uc3QgZGVsdGEgPSBub3cuZ2V0VVRDRGF5KCk7CiAgc2xvdCA9IG5ldyBEYXRlKHNsb3QuZ2V0VGltZSgpIC0gZGVsdGEgKiA4NjQwMDAwMCk7CiAgaWYgKHNsb3QuZ2V0VGltZSgpID4gbm93LmdldFRpbWUoKSkgc2xvdCA9IG5ldyBEYXRlKHNsb3QuZ2V0VGltZSgpIC0gNyAqIDg2NDAwMDAwKTsKfSBlbHNlIGlmIChtb2RlID09PSAnbW9udGhseScpIHsKICBjb25zdCBbaGgsIG1tXSA9IHNsb3RVdGMuc3BsaXQoJzonKS5tYXAoTnVtYmVyKTsKICBzbG90ID0gbmV3IERhdGUoRGF0ZS5VVEMobm93LmdldFVUQ0Z1bGxZZWFyKCksIG5vdy5nZXRVVENNb250aCgpLCBzbG90RGF5LCBoaCwgbW0sIDApKTsKICBpZiAoc2xvdC5nZXRUaW1lKCkgPiBub3cuZ2V0VGltZSgpKSBzbG90ID0gbmV3IERhdGUoRGF0ZS5VVEMobm93LmdldFVUQ0Z1bGxZZWFyKCksIG5vdy5nZXRVVENNb250aCgpIC0gMSwgc2xvdERheSwgaGgsIG1tLCAwKSk7Cn0gZWxzZSB7CiAgY29uc3QgW2hoLCBtbV0gPSBzbG90VXRjLnNwbGl0KCc6JykubWFwKE51bWJlcik7CiAgc2xvdCA9IG5ldyBEYXRlKERhdGUuVVRDKG5vdy5nZXRVVENGdWxsWWVhcigpLCBub3cuZ2V0VVRDTW9udGgoKSwgbm93LmdldFVUQ0RhdGUoKSwgaGgsIG1tLCAwKSk7CiAgaWYgKHNsb3QuZ2V0VGltZSgpID4gbm93LmdldFRpbWUoKSArIDYwICogNjAgKiAxMDAwKSBzbG90ID0gbmV3IERhdGUoc2xvdC5nZXRUaW1lKCkgLSA4NjQwMDAwMCk7Cn0KY29uc3QgcmVzID0gYXdhaXQgZmV0Y2goJ2h0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvJyArIHJlcG8gKyAnL2FjdGlvbnMvd29ya2Zsb3dzLycgKyB3b3JrZmxvdyArICcvcnVucz9wZXJfcGFnZT0xNScsIHsKICBoZWFkZXJzOiB7CiAgICBBY2NlcHQ6ICdhcHBsaWNhdGlvbi92bmQuZ2l0aHViK2pzb24nLAogICAgQXV0aG9yaXphdGlvbjogJ0JlYXJlciAnICsgdG9rZW4sCiAgICAnWC1HaXRIdWItQXBpLVZlcnNpb24nOiAnMjAyMi0xMS0yOCcsCiAgICAnVXNlci1BZ2VudCc6ICdjZi1zdGF0aWMtc3luYy1za2lwLWRlbGF5ZWQtc2NoZWR1bGUnLAogIH0sCn0pOwppZiAoIXJlcy5vaykgewogIGNvbnNvbGUuZXJyb3IoJ0dpdEh1YiAnICsgcmVzLnN0YXR1cyk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9CmNvbnN0IGRhdGEgPSBhd2FpdCByZXMuanNvbigpOwpjb25zdCBoaXQgPSAoZGF0YS53b3JrZmxvd19ydW5zIHx8IFtdKS5maW5kKChydW4pID0+IHJ1bi5pZCAhPT0gY3VycmVudCAmJiBEYXRlLnBhcnNlKHJ1bi5jcmVhdGVkX2F0KSA+PSBzbG90LmdldFRpbWUoKSAtIDUgKiA2MDAwMCAmJiAocnVuLnN0YXR1cyA9PT0gJ3F1ZXVlZCcgfHwgcnVuLnN0YXR1cyA9PT0gJ2luX3Byb2dyZXNzJyB8fCBydW4uY29uY2x1c2lvbiA9PT0gJ3N1Y2Nlc3MnKSk7CmNvbnN0IHNraXAgPSBCb29sZWFuKGhpdCk7CmlmIChza2lwKSBjb25zb2xlLmxvZygnYWxyZWFkeSByYW4gYXMgJyArIGhpdC5pZCArICcgKCcgKyBoaXQuZXZlbnQgKyAnKSBzaW5jZSAnICsgc2xvdC50b0lTT1N0cmluZygpICsgJyAtIHNraXAnKTsKZWxzZSBjb25zb2xlLmxvZygnbm8gZWFybGllciBydW4gYWZ0ZXIgJyArIHNsb3QudG9JU09TdHJpbmcoKSArICcgLSBwcm9jZWVkJyk7CmZzLmFwcGVuZEZpbGVTeW5jKHByb2Nlc3MuZW52LkdJVEhVQl9PVVRQVVQsICdza2lwPScgKyBza2lwICsgJ1xuJyk7Cg== | base64 -d | node --input-type=module
+
       - name: Checkout cf-static-sync
+        if: steps.delayed_guard.outputs.skip != 'true'
         uses: actions/checkout@v4
 
       - name: Schedule gate (Asia/Taipei)
+        if: steps.delayed_guard.outputs.skip != 'true'
         id: gate
         continue-on-error: true
         run: node tools/pay-pipeline/should-run.mjs
 
       - name: Skip outside cadence days
-        if: steps.gate.outcome == 'failure' && github.event_name == 'schedule'
+        if: steps.delayed_guard.outputs.skip != 'true' && (steps.gate.outcome == 'failure' && github.event_name == 'schedule')
         run: |
           echo "Outside every-5-days Taipei cadence days (1/6/11/16/21/26) — exiting successfully."
           exit 0
 
       - name: Require secrets
-        if: steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch'
+        if: steps.delayed_guard.outputs.skip != 'true' && (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch')
         run: |
           if [ -z "${{ secrets.GEMINI_API_KEY }}" ]; then
             echo "Missing secret GEMINI_API_KEY"
@@ -77,7 +91,7 @@ jobs:
           fi
 
       - name: Checkout CardSwitch (optional publish target)
-        if: (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch') && inputs.skip_publish_cardswitch != true
+        if: steps.delayed_guard.outputs.skip != 'true' && ((steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch') && inputs.skip_publish_cardswitch != true)
         uses: actions/checkout@v4
         with:
           repository: ${{ secrets.CARDSWITCH_REPO }}
@@ -86,7 +100,7 @@ jobs:
           fetch-depth: 0
 
       - name: Ensure local pay cache exists
-        if: steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch'
+        if: steps.delayed_guard.outputs.skip != 'true' && (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch')
         run: |
           mkdir -p data/pay
           if [ ! -f data/pay/platforms.json ] && [ -d cardswitch/data/pay ]; then
@@ -96,7 +110,7 @@ jobs:
           ls -la data/pay | head -40
 
       - name: Setup Node
-        if: steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch'
+        if: steps.delayed_guard.outputs.skip != 'true' && (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch')
         uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -104,20 +118,20 @@ jobs:
           cache-dependency-path: tools/pay-activities/package-lock.json
 
       - name: Install pay-activities deps
-        if: steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch'
+        if: steps.delayed_guard.outputs.skip != 'true' && (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch')
         working-directory: tools/pay-activities
         run: |
           if [ -f package-lock.json ]; then npm ci; else npm install; fi
 
       - name: Write Gemini .env
-        if: steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch'
+        if: steps.delayed_guard.outputs.skip != 'true' && (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch')
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           printf 'GEMINI_API_KEY=%s\nGEMINI_MODEL=gemini-3.1-flash-lite\n' "$GEMINI_API_KEY" > tools/pay-activities/.env
 
       - name: Run pay pipeline (writes data/pay cache)
-        if: steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch'
+        if: steps.delayed_guard.outputs.skip != 'true' && (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch')
         env:
           PAY_DATA_DIR: ${{ github.workspace }}/data/pay
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -140,7 +154,7 @@ jobs:
           node tools/pay-pipeline/run.mjs "${EXTRA[@]}"
 
       - name: Upload pay data artifact
-        if: steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch'
+        if: steps.delayed_guard.outputs.skip != 'true' && (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch')
         uses: actions/upload-artifact@v4
         with:
           name: pay-data-cache
@@ -149,7 +163,7 @@ jobs:
           retention-days: 14
 
       - name: Commit data/pay cache on cf-static-sync
-        if: steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch'
+        if: steps.delayed_guard.outputs.skip != 'true' && (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -164,14 +178,14 @@ jobs:
           fi
 
       - name: Publish data/pay to CardSwitch
-        if: (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch') && inputs.skip_publish_cardswitch != true
+        if: steps.delayed_guard.outputs.skip != 'true' && ((steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch') && inputs.skip_publish_cardswitch != true)
         env:
           PAY_DATA_DIR: ${{ github.workspace }}/data/pay
           CARDSWITCH_PAY_DIR: ${{ github.workspace }}/cardswitch/data/pay
         run: node tools/pay-pipeline/publish-pay-to-cardswitch.mjs
 
       - name: Commit data/pay to CardSwitch
-        if: (steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch') && inputs.skip_publish_cardswitch != true
+        if: steps.delayed_guard.outputs.skip != 'true' && ((steps.gate.outcome == 'success' || github.event_name == 'workflow_dispatch') && inputs.skip_publish_cardswitch != true)
         working-directory: cardswitch
         run: |
           git config user.name "github-actions[bot]"
@@ -200,7 +214,7 @@ jobs:
           exit 1
 
       - name: Notify Telegram on failure
-        if: failure()
+        if: steps.delayed_guard.outputs.skip != 'true' && (failure())
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

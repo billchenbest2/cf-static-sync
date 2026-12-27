@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: cardswitch-community-publish
@@ -19,10 +20,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Skip delayed GitHub schedule if Cloudflare already ran
+        id: delayed_guard
+        if: github.event_name == 'schedule'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WORKFLOW_FILE: cardswitch-community-publish.yml
+          SLOT_MODE: daily
+          SLOT_UTC: "18:40"
+          SLOT_DAY: ""
+        run: echo aW1wb3J0IGZzIGZyb20gJ25vZGU6ZnMnOwpjb25zdCB0b2tlbiA9IHByb2Nlc3MuZW52LkdJVEhVQl9UT0tFTjsKY29uc3QgcmVwbyA9IHByb2Nlc3MuZW52LkdJVEhVQl9SRVBPU0lUT1JZOwpjb25zdCB3b3JrZmxvdyA9IHByb2Nlc3MuZW52LldPUktGTE9XX0ZJTEU7CmNvbnN0IG1vZGUgPSBwcm9jZXNzLmVudi5TTE9UX01PREU7CmNvbnN0IHNsb3RVdGMgPSBwcm9jZXNzLmVudi5TTE9UX1VUQyB8fCAnJzsKY29uc3Qgc2xvdERheSA9IE51bWJlcihwcm9jZXNzLmVudi5TTE9UX0RBWSB8fCAwKTsKY29uc3QgY3VycmVudCA9IE51bWJlcihwcm9jZXNzLmVudi5HSVRIVUJfUlVOX0lEIHx8IDApOwpjb25zdCBub3cgPSBuZXcgRGF0ZSgpOwpsZXQgc2xvdDsKaWYgKG1vZGUgPT09ICdldmVyeTNoJykgewogIGNvbnN0IGhvdXIgPSBub3cuZ2V0VVRDSG91cnMoKTsKICBzbG90ID0gbmV3IERhdGUoRGF0ZS5VVEMobm93LmdldFVUQ0Z1bGxZZWFyKCksIG5vdy5nZXRVVENNb250aCgpLCBub3cuZ2V0VVRDRGF0ZSgpLCBob3VyIC0gKGhvdXIgJSAzKSwgMCwgMCkpOwp9IGVsc2UgaWYgKG1vZGUgPT09ICd3ZWVrbHknKSB7CiAgY29uc3QgW2hoLCBtbV0gPSBzbG90VXRjLnNwbGl0KCc6JykubWFwKE51bWJlcik7CiAgc2xvdCA9IG5ldyBEYXRlKERhdGUuVVRDKG5vdy5nZXRVVENGdWxsWWVhcigpLCBub3cuZ2V0VVRDTW9udGgoKSwgbm93LmdldFVUQ0RhdGUoKSwgaGgsIG1tLCAwKSk7CiAgY29uc3QgZGVsdGEgPSBub3cuZ2V0VVRDRGF5KCk7CiAgc2xvdCA9IG5ldyBEYXRlKHNsb3QuZ2V0VGltZSgpIC0gZGVsdGEgKiA4NjQwMDAwMCk7CiAgaWYgKHNsb3QuZ2V0VGltZSgpID4gbm93LmdldFRpbWUoKSkgc2xvdCA9IG5ldyBEYXRlKHNsb3QuZ2V0VGltZSgpIC0gNyAqIDg2NDAwMDAwKTsKfSBlbHNlIGlmIChtb2RlID09PSAnbW9udGhseScpIHsKICBjb25zdCBbaGgsIG1tXSA9IHNsb3RVdGMuc3BsaXQoJzonKS5tYXAoTnVtYmVyKTsKICBzbG90ID0gbmV3IERhdGUoRGF0ZS5VVEMobm93LmdldFVUQ0Z1bGxZZWFyKCksIG5vdy5nZXRVVENNb250aCgpLCBzbG90RGF5LCBoaCwgbW0sIDApKTsKICBpZiAoc2xvdC5nZXRUaW1lKCkgPiBub3cuZ2V0VGltZSgpKSBzbG90ID0gbmV3IERhdGUoRGF0ZS5VVEMobm93LmdldFVUQ0Z1bGxZZWFyKCksIG5vdy5nZXRVVENNb250aCgpIC0gMSwgc2xvdERheSwgaGgsIG1tLCAwKSk7Cn0gZWxzZSB7CiAgY29uc3QgW2hoLCBtbV0gPSBzbG90VXRjLnNwbGl0KCc6JykubWFwKE51bWJlcik7CiAgc2xvdCA9IG5ldyBEYXRlKERhdGUuVVRDKG5vdy5nZXRVVENGdWxsWWVhcigpLCBub3cuZ2V0VVRDTW9udGgoKSwgbm93LmdldFVUQ0RhdGUoKSwgaGgsIG1tLCAwKSk7CiAgaWYgKHNsb3QuZ2V0VGltZSgpID4gbm93LmdldFRpbWUoKSArIDYwICogNjAgKiAxMDAwKSBzbG90ID0gbmV3IERhdGUoc2xvdC5nZXRUaW1lKCkgLSA4NjQwMDAwMCk7Cn0KY29uc3QgcmVzID0gYXdhaXQgZmV0Y2goJ2h0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvJyArIHJlcG8gKyAnL2FjdGlvbnMvd29ya2Zsb3dzLycgKyB3b3JrZmxvdyArICcvcnVucz9wZXJfcGFnZT0xNScsIHsKICBoZWFkZXJzOiB7CiAgICBBY2NlcHQ6ICdhcHBsaWNhdGlvbi92bmQuZ2l0aHViK2pzb24nLAogICAgQXV0aG9yaXphdGlvbjogJ0JlYXJlciAnICsgdG9rZW4sCiAgICAnWC1HaXRIdWItQXBpLVZlcnNpb24nOiAnMjAyMi0xMS0yOCcsCiAgICAnVXNlci1BZ2VudCc6ICdjZi1zdGF0aWMtc3luYy1za2lwLWRlbGF5ZWQtc2NoZWR1bGUnLAogIH0sCn0pOwppZiAoIXJlcy5vaykgewogIGNvbnNvbGUuZXJyb3IoJ0dpdEh1YiAnICsgcmVzLnN0YXR1cyk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9CmNvbnN0IGRhdGEgPSBhd2FpdCByZXMuanNvbigpOwpjb25zdCBoaXQgPSAoZGF0YS53b3JrZmxvd19ydW5zIHx8IFtdKS5maW5kKChydW4pID0+IHJ1bi5pZCAhPT0gY3VycmVudCAmJiBEYXRlLnBhcnNlKHJ1bi5jcmVhdGVkX2F0KSA+PSBzbG90LmdldFRpbWUoKSAtIDUgKiA2MDAwMCAmJiAocnVuLnN0YXR1cyA9PT0gJ3F1ZXVlZCcgfHwgcnVuLnN0YXR1cyA9PT0gJ2luX3Byb2dyZXNzJyB8fCBydW4uY29uY2x1c2lvbiA9PT0gJ3N1Y2Nlc3MnKSk7CmNvbnN0IHNraXAgPSBCb29sZWFuKGhpdCk7CmlmIChza2lwKSBjb25zb2xlLmxvZygnYWxyZWFkeSByYW4gYXMgJyArIGhpdC5pZCArICcgKCcgKyBoaXQuZXZlbnQgKyAnKSBzaW5jZSAnICsgc2xvdC50b0lTT1N0cmluZygpICsgJyAtIHNraXAnKTsKZWxzZSBjb25zb2xlLmxvZygnbm8gZWFybGllciBydW4gYWZ0ZXIgJyArIHNsb3QudG9JU09TdHJpbmcoKSArICcgLSBwcm9jZWVkJyk7CmZzLmFwcGVuZEZpbGVTeW5jKHByb2Nlc3MuZW52LkdJVEhVQl9PVVRQVVQsICdza2lwPScgKyBza2lwICsgJ1xuJyk7Cg== | base64 -d | node --input-type=module
+
       - name: Checkout cf-static-sync
+        if: steps.delayed_guard.outputs.skip != 'true'
         uses: actions/checkout@v4
 
       - name: Require secrets
+        if: steps.delayed_guard.outputs.skip != 'true'
         run: |
           if [ -z "${{ secrets.CARDSWITCH_REPO }}" ] || [ -z "${{ secrets.PAYMENTMAPTW_APP_TOKEN }}" ]; then
             echo "Need CARDSWITCH_REPO and PAYMENTMAPTW_APP_TOKEN"
@@ -38,6 +52,7 @@ jobs:
           fi
 
       - name: Checkout CardSwitch
+        if: steps.delayed_guard.outputs.skip != 'true'
         uses: actions/checkout@v4
         with:
           repository: ${{ secrets.CARDSWITCH_REPO }}
@@ -46,11 +61,13 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Node
+        if: steps.delayed_guard.outputs.skip != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: "22"
 
       - name: Export approved rows from D1
+        if: steps.delayed_guard.outputs.skip != 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -69,6 +86,7 @@ jobs:
           "
 
       - name: Encrypt ui_compat_lib.js and push CardSwitch
+        if: steps.delayed_guard.outputs.skip != 'true'
         working-directory: cardswitch
         env:
           D1_APPROVED_JSON: /tmp/d1-approved.json
