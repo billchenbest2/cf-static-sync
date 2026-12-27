@@ -32,7 +32,18 @@ import {
   parseCtbcCalHtml,
   parseDbsAovMerchants,
   mergeDbsAovCrawledData,
+  parseDbsAovActivityPeriod,
+  getTodayLocalDate,
 } from './parsers.mjs';
+import {
+  discoverRichartFeatureLinks,
+  pickRichartSchemeLink,
+  pickRichartCouponLink,
+  parseRichartBenefitHtml,
+  parseRichartLinepayCouponHtml,
+  applyRichartChillEffectivePeriod,
+  serializeRichartCrawl,
+} from './richart-cms.mjs';
 
 const ROOT = path.resolve(process.cwd());
 const OUTPUT_ROOT = process.env.CRAWLER_OUTPUT_DIR
@@ -49,7 +60,8 @@ const UA =
 const SOURCES = {
   cubeModel:
     'https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list.model.json',
-  richart: 'https://mkp.taishinbank.com.tw/s/2025/RichartCard_2025/index.html',
+  richartHub: 'https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/',
+  richartLegacy: 'https://mkp.taishinbank.com.tw/s/2025/RichartCard_2025/index.html',
   unicard:
     'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard',
   ctbcLinepay:
@@ -501,10 +513,44 @@ async function crawlCube() {
 }
 
 async function crawlRichart() {
-  const html = await fetchText(SOURCES.richart);
-  const parsed = parseRichartHtml(html);
   const legacy = await readJsonFile('cards/builtin/taishin/data.json');
-  return mergeRichartWithLegacy(parsed, legacy || {});
+  const today = getTodayLocalDate();
+  let parsed = null;
+  let sourceUrl = '';
+
+  try {
+    const hubHtml = await fetchText(SOURCES.richartHub);
+    const links = discoverRichartFeatureLinks(hubHtml, SOURCES.richartHub);
+    const scheme = pickRichartSchemeLink(links);
+    if (!scheme?.url) throw new Error('richart hub: scheme link not found');
+    const schemeHtml = await fetchText(scheme.url);
+    parsed = parseRichartBenefitHtml(schemeHtml);
+    sourceUrl = scheme.url;
+    console.log(`richart: using ${scheme.title} -> ${scheme.url}`);
+
+    const coupon = pickRichartCouponLink(links);
+    if (coupon?.url) {
+      try {
+        const couponHtml = await fetchText(coupon.url);
+        const linepayCoupon = parseRichartLinepayCouponHtml(couponHtml);
+        if (linepayCoupon) parsed.linepayCoupon = { ...linepayCoupon, sourceUrl: coupon.url };
+      } catch (error) {
+        console.warn(`richart coupon skipped: ${error?.message || error}`);
+      }
+    }
+  } catch (error) {
+    console.warn(`richart hub/campaign failed, fallback legacy page: ${error?.message || error}`);
+    const html = await fetchText(SOURCES.richartLegacy);
+    parsed = parseRichartHtml(html);
+    sourceUrl = SOURCES.richartLegacy;
+  }
+
+  const effective = applyRichartChillEffectivePeriod(parsed, legacy || {}, today);
+  if (effective.chillPending) {
+    console.log('richart: Chill list not yet effective, keeping current chill merchants');
+  }
+  const merged = mergeRichartWithLegacy(serializeRichartCrawl(effective, sourceUrl), legacy || {});
+  return merged;
 }
 
 async function crawlUnicard() {
@@ -601,7 +647,9 @@ async function crawlDbsAov() {
   const merchants = parseDbsAovMerchants(html);
   if (!merchants.length) throw new Error('dbs aov: no lifestyle merchants parsed');
   const existing = await readJsonFile('cards/builtin/dbsAov/data.json');
-  return mergeDbsAovCrawledData(existing, merchants, SOURCES.dbsAov);
+  const period = parseDbsAovActivityPeriod(html);
+  if (!period) console.warn('dbs aov: activity period not found, keeping existing period');
+  return mergeDbsAovCrawledData(existing, merchants, SOURCES.dbsAov, period, getTodayLocalDate());
 }
 
 async function crawlMiles() {

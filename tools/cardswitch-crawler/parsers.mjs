@@ -68,8 +68,16 @@ function dedupeBy(arr, getKey) {
 }
 
 export function getTodayLocalDate() {
-  const now = new Date();
-  return new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Taipei',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(new Date());
+  const year = Number(parts.find((part) => part.type === 'year')?.value);
+  const month = Number(parts.find((part) => part.type === 'month')?.value);
+  const day = Number(parts.find((part) => part.type === 'day')?.value);
+  return new Date(year, month - 1, day);
 }
 
 function normalizePlainText(s) {
@@ -392,7 +400,7 @@ function normalizeRichartSoftWraps(text) {
   return String(text || '').replace(/([A-Za-z0-9])\s*\n\s*([A-Za-z0-9])/g, '$1 $2');
 }
 
-function parseRichartClassicMerchantLine(line) {
+export function parseRichartClassicMerchantLine(line) {
   let s = String(line || '').replace(/^[*\-]\s*/, '').trim();
   if (!s) return [];
   s = s.replace(/詳見[\s\S]*$/i, '');
@@ -3339,8 +3347,32 @@ export function normalizeDbsAovCashbackContract(data) {
   return data;
 }
 
-export function mergeDbsAovCrawledData(existing, parsedMerchants, sourceUrl) {
+export function parseDbsAovActivityPeriod(html) {
+  const text = normalizeText(html);
+  const notice =
+    text.match(/1\.\s*活動期間[：:]\s*(\d{4}\/\d{1,2}\/\d{1,2})\s*[∼~～\-－]\s*(\d{4}\/\d{1,2}\/\d{1,2})/) ||
+    text.match(/活動期間[：:]\s*(\d{4}\/\d{1,2}\/\d{1,2})\s*[∼~～]\s*(\d{4}\/\d{1,2}\/\d{1,2})/);
+  if (!notice) return null;
+  const pad = (raw) => {
+    const [y, m, d] = String(raw).split('/');
+    return `${y}/${String(m).padStart(2, '0')}/${String(d).padStart(2, '0')}`;
+  };
+  return {
+    start: makeLocalDate(...notice[1].split('/')),
+    end: makeLocalDate(...notice[2].split('/')),
+    label: `${pad(notice[1])}～${pad(notice[2])}`,
+  };
+}
+
+export function mergeDbsAovCrawledData(existing, parsedMerchants, sourceUrl, activityPeriod, today = getTodayLocalDate()) {
   const base = existing && typeof existing === 'object' ? { ...existing } : {};
+  const parsedLabel = activityPeriod?.label || '';
+  const parsedStart = activityPeriod?.start;
+  const keepExistingPeriod =
+    parsedStart instanceof Date &&
+    today instanceof Date &&
+    today.getTime() < parsedStart.getTime() &&
+    Boolean(base.activity_period);
   const staticItems = (Array.isArray(base.items) ? base.items : []).filter(
     (i) => i.type === 'general' || i.type === 'overseas_region',
   );
@@ -3379,7 +3411,9 @@ export function mergeDbsAovCrawledData(existing, parsedMerchants, sourceUrl) {
     card_name: base.card_name || '星展傳說對決聯名卡',
     updated_at: new Date().toISOString().slice(0, 10),
     sourceUrl: sourceUrl || base.sourceUrl,
-    activity_period: base.activity_period || '2026/07/01～2026/12/31',
+    activity_period: keepExistingPeriod
+      ? base.activity_period
+      : parsedLabel || base.activity_period || '2026/07/01～2026/12/31',
     base_pct_upgraded: base.base_pct_upgraded ?? 1,
     base_pct_basic: base.base_pct_basic || { domestic: 0.2, overseas: 1 },
     items: [generalItem, ...lifestyleItems, ...overseasItems],

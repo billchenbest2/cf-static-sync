@@ -40,9 +40,18 @@ import {
   normalizeDbsAovCashbackContract,
   normalizeFubonLikeCashbackContract,
   parseRichartHtml,
+  parseDbsAovActivityPeriod,
+  getTodayLocalDate,
   stampUpdatedAt,
   shouldRewriteManagedJson,
 } from './parsers.mjs';
+import {
+  discoverRichartFeatureLinks,
+  pickRichartSchemeLink,
+  pickRichartCouponLink,
+  parseRichartCmsHtml,
+  applyRichartChillEffectivePeriod,
+} from './richart-cms.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_CARDSWITCH_ROOT = path.resolve(__dirname, '../../../../CardSwitch-main');
@@ -395,6 +404,74 @@ describe('crawler parsers — fixture tests', () => {
     assert.ok(out.travel.some((row) => row[0] === 'Uber'));
     assert.ok(!out.travel.some((row) => row[0] === '航空公司'));
     assert.ok(!out.travel.some((row) => row[0] === '海外交通/網路'));
+  });
+
+  it('richart hub: discovers current scheme and coupon links', () => {
+    const html = readFixture('richart-hub-feature.html');
+    const links = discoverRichartFeatureLinks(
+      html,
+      'https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/',
+    );
+    const scheme = pickRichartSchemeLink(links);
+    const coupon = pickRichartCouponLink(links);
+    assert.ok(scheme?.url.includes('/overview/future/'), scheme?.url);
+    assert.match(scheme.title, /Chill|7\+1/);
+    assert.ok(coupon?.url.includes('/overview/future/'), coupon?.url);
+    assert.match(coupon.title, /領券/);
+  });
+
+  it('richart cms: parses Chill 2.0 merchants and classic plans', () => {
+    const out = parseRichartCmsHtml(readFixture('richart-cms-scheme.html'));
+    assert.ok(out.chill.some((row) => row[0] === '壽司郎' && row[1] === '10%'));
+    assert.ok(out.chill.some((row) => row[0] === '寵物公園' && row[1] === '5%'));
+    assert.ok(out.chill.some((row) => row[0] === 'HAY' && row[1] === '5%'));
+    assert.equal(out.chill.some((row) => row[0] === 'CAFE ACME'), false);
+    assert.ok(out.day.some((row) => row[0] === '7-11'));
+    assert.ok(out.eat.some((row) => row[0] === '錢櫃'));
+    assert.ok(out.travel.some((row) => row[0] === '中華航空'));
+    assert.equal(out.chillPeriod?.label, '2027/1/1~2027/3/31');
+  });
+
+  it('richart cms: keeps legacy Chill list before the new period starts', () => {
+    const parsed = parseRichartCmsHtml(readFixture('richart-cms-scheme.html'));
+    const legacy = { chill: [['CAFE ACME', '10%']] };
+    const before = applyRichartChillEffectivePeriod(parsed, legacy, new Date(2026, 11, 27));
+    assert.deepEqual(before.chill, legacy.chill);
+    const after = applyRichartChillEffectivePeriod(parsed, legacy, new Date(2027, 0, 1));
+    assert.ok(after.chill.some((row) => row[0] === '壽司郎'));
+  });
+
+  it('unicard: preview heading still selects the 2027 list on Jan 1', () => {
+    const html = `
+      <p>2026/7/1~2026/12/31適用百大指定消費列表如下</p>
+      <table><tbody>
+        <tr><td>指定百大指定消費</td><td></td></tr>
+        <tr><td>行動支付</td><td>LINE Pay、街口支付</td></tr>
+      </tbody></table>
+      <p>【新活動預告】 2027/1/1~2027/6/30適用百大指定消費列表如下</p>
+      <table><tbody>
+        <tr><td>指定百大指定消費</td><td></td></tr>
+        <tr><td>行動支付</td><td>LINE Pay、全支付</td></tr>
+        <tr><td>生活採買</td><td>美廉社</td></tr>
+      </tbody></table>`;
+    const dec31 = parseUnicardHtml(html, new Date(2026, 11, 31)).map((row) => row[0]);
+    const jan1 = parseUnicardHtml(html, new Date(2027, 0, 1)).map((row) => row[0]);
+    assert.ok(dec31.includes('行動支付：街口支付'));
+    assert.ok(!jan1.includes('行動支付：街口支付'));
+    assert.ok(jan1.includes('生活採買：美廉社'));
+  });
+
+  it('dbs aov: reads 2027 activity period and waits until the start date', () => {
+    const html = '<li>活動期間：2027/01/01∼2027/06/30。</li>';
+    const period = parseDbsAovActivityPeriod(html);
+    assert.equal(period.label, '2027/01/01～2027/06/30');
+    const merchants = [{ name: 'Netflix', category: '影音', keywords: ['Netflix'] }];
+    const existing = { activity_period: '2026/07/01～2026/12/31', items: [] };
+    const before = mergeDbsAovCrawledData(existing, merchants, 'https://example.test/aov', period, new Date(2026, 11, 27));
+    const after = mergeDbsAovCrawledData(existing, merchants, 'https://example.test/aov', period, new Date(2027, 0, 1));
+    assert.equal(before.activity_period, '2026/07/01～2026/12/31');
+    assert.equal(after.activity_period, '2027/01/01～2027/06/30');
+    assert.ok(getTodayLocalDate() instanceof Date);
   });
 });
 
