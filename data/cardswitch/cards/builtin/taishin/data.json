@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-24T21:31:45.166Z",
+  "updatedAt": "2026-12-27T01:42:24.297Z",
   "chill": [
     [
       "詹記麻辣火鍋",
@@ -412,7 +412,7 @@
       "LOPIA"
     ],
     [
-      "智生活(7/8起新增)"
+      "智生活"
     ],
     [
       "臺鐵"
@@ -516,7 +516,7 @@
       "南紡購物中心"
     ],
     [
-      "誠品生活(含線上)"
+      "誠品生活(含誠品線上)"
     ],
     [
       "京站"
@@ -537,7 +537,7 @@
       "Mitsui Shopping Park LaLaport(南港/台中)"
     ],
     [
-      "MITSUI OUTLET PARK (林口/台中港/台南)"
+      "MITSUI OUTLET PARK (林口、台中港、台南)"
     ],
     [
       "華泰名品城"
@@ -608,21 +608,6 @@
       "FunNow"
     ],
     [
-      "錢櫃"
-    ],
-    [
-      "好樂迪"
-    ],
-    [
-      "ONCOR"
-    ],
-    [
-      "sing!go"
-    ],
-    [
-      "享溫馨"
-    ],
-    [
       "晶華國際酒店集團"
     ],
     [
@@ -656,7 +641,19 @@
       "礁溪寒沐酒店"
     ],
     [
-      "住宿券"
+      "錢櫃"
+    ],
+    [
+      "好樂迪"
+    ],
+    [
+      "ONCOR"
+    ],
+    [
+      "sing!go"
+    ],
+    [
+      "享溫馨"
     ]
   ],
   "digital": [
@@ -759,6 +756,27 @@
       "海外消費(含實體及線上、歐洲國家交易)"
     ],
     [
+      "Uber"
+    ],
+    [
+      "Grab"
+    ],
+    [
+      "SUICA"
+    ],
+    [
+      "ICOCA"
+    ],
+    [
+      "PASMO"
+    ],
+    [
+      "WOWPASS"
+    ],
+    [
+      "AIRSIM"
+    ],
+    [
       "中華航空"
     ],
     [
@@ -802,27 +820,6 @@
     ],
     [
       "越捷航空"
-    ],
-    [
-      "Uber"
-    ],
-    [
-      "Grab"
-    ],
-    [
-      "SUICA"
-    ],
-    [
-      "ICOCA"
-    ],
-    [
-      "PASMO"
-    ],
-    [
-      "WOWPASS"
-    ],
-    [
-      "AIRSIM"
     ],
     [
       "Klook"
@@ -899,5 +896,17 @@
     "travel": "玩旅刷",
     "holiday": "假日刷",
     "linepay": "LINE Pay"
-  }
+  },
+  "chillPeriod": {
+    "start": "2027/01/01",
+    "end": "2027/03/31",
+    "label": "2027/1/1~2027/3/31"
+  },
+  "linepayCoupon": {
+    "rate": "0.7%",
+    "cap": 300,
+    "period": "2027/1/1 ~ 3/31",
+    "sourceUrl": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/77509a62-84c5-11f0-b432-0050568c09e3"
+  },
+  "sourceUrl": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/ab46dfa7-5d88-11f1-b50f-0050568c09e3"
 }
