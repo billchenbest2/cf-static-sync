@@ -339,3 +339,169 @@ function formatLocalDate(value) {
   const d = String(value.getDate()).padStart(2, '0');
   return `${y}/${m}/${d}`;
 }
+
+function compactRichartText(html) {
+  return normalizeText(html).replace(/\s+/g, '');
+}
+
+function pickLatestLongRange(text) {
+  const ranges = [...String(text || '').matchAll(/(20\d{2}\/\d{1,2}\/\d{1,2})[－\-–—~～](20\d{2}\/\d{1,2}\/\d{1,2})/g)]
+    .map((match) => parseCompactRange(match[0], /(20\d{2}\/\d{1,2}\/\d{1,2})[－\-–—~～](20\d{2}\/\d{1,2}\/\d{1,2})/))
+    .filter((range) => range && range.end.getTime() - range.start.getTime() >= 80 * 24 * 60 * 60 * 1000);
+  ranges.sort((a, b) => b.end.getTime() - a.end.getTime() || b.start.getTime() - a.start.getTime());
+  return ranges[0] || null;
+}
+
+function parseCompactRange(text, pattern) {
+  const match = String(text || '').match(pattern);
+  if (!match) return null;
+  const start = match[1].split('/').map(Number);
+  const end = match[2].split('/').map(Number);
+  if (start.length < 3 || end.length < 3) return null;
+  return {
+    start: new Date(start[0], start[1] - 1, start[2]),
+    end: new Date(end[0], end[1] - 1, end[2]),
+    label: `${match[1]}~${match[2]}`,
+  };
+}
+
+export function extractRichartPagePeriods(html) {
+  const text = compactRichartText(html);
+  const chill =
+    parseCompactRange(text, /(20\d{2}\/\d{1,2}\/\d{1,2})[－\-–~～](20\d{2}\/\d{1,2}\/\d{1,2})快樂上市/) ||
+    parseCompactRange(text, /Chill刷[\s\S]{0,80}?活動期間[：:]?(20\d{2}\/\d{1,2}\/\d{1,2})[－\-–~～](20\d{2}\/\d{1,2}\/\d{1,2})/) ||
+    parseCompactRange(text, /活動期間[：:]?(20\d{2}\/\d{1,2}\/\d{1,2})[－\-–~～](20\d{2}\/\d{1,2}\/\d{1,2})[^。]{0,12}RichartLife/);
+  const campaign = pickLatestLongRange(text);
+  const chillEndOnly = text.match(/Chill刷[^。]{0,24}展延至(20\d{2}\/\d{1,2}\/\d{1,2})/);
+  return {
+    chill: chill || (chillEndOnly ? { start: null, end: null, label: `~${chillEndOnly[1]}` } : null),
+    campaign,
+  };
+}
+
+function merchantKey(name) {
+  return String(name || '')
+    .replace(/[（(][^）)]*[）)]/g, '')
+    .replace(/\s+/g, '')
+    .toLowerCase();
+}
+
+function planKeys(rows) {
+  return new Set((rows || []).map((row) => merchantKey(row?.[0])).filter(Boolean));
+}
+
+function comparePlanRows(hubRows, legacyRows) {
+  const hub = planKeys(hubRows);
+  const legacy = planKeys(legacyRows);
+  let shared = 0;
+  for (const key of hub) if (legacy.has(key)) shared += 1;
+  const union = new Set([...hub, ...legacy]).size || 1;
+  return {
+    hub: hub.size,
+    legacy: legacy.size,
+    overlap: Number((shared / union).toFixed(3)),
+    onlyHub: [...hub].filter((key) => !legacy.has(key)).slice(0, 12),
+    onlyLegacy: [...legacy].filter((key) => !hub.has(key)).slice(0, 12),
+  };
+}
+
+function periodCovers(period, today) {
+  if (!period?.start || !period?.end || !(today instanceof Date)) return false;
+  const time = today.getTime();
+  return time >= period.start.getTime() && time <= period.end.getTime();
+}
+
+function samePeriod(left, right) {
+  if (!left?.label || !right?.label) return false;
+  return left.label === right.label;
+}
+
+const CLASSIC_PLANS = ['pay', 'day', 'big', 'eat', 'digital', 'travel'];
+const CLASSIC_OVERLAP_MIN = 0.8;
+
+export function compareRichartSources(hubParsed, legacyParsed, hubPeriods, legacyPeriods, today) {
+  const plans = {};
+  let classicMismatch = false;
+  for (const plan of CLASSIC_PLANS) {
+    const result = comparePlanRows(hubParsed?.[plan], legacyParsed?.[plan]);
+    plans[plan] = result;
+    if (result.overlap < CLASSIC_OVERLAP_MIN) classicMismatch = true;
+  }
+  const chill = comparePlanRows(hubParsed?.chill, legacyParsed?.chill);
+  const chillPeriodsAgree = samePeriod(hubPeriods?.chill, legacyPeriods?.chill);
+  const campaignPeriodsAgree = samePeriod(hubPeriods?.campaign, legacyPeriods?.campaign);
+  const chillComparable = chillPeriodsAgree && periodCovers(hubPeriods?.chill, today);
+  const chillMismatch = chillComparable && chill.overlap < CLASSIC_OVERLAP_MIN;
+  return {
+    hubPeriods: serializePeriods(hubPeriods),
+    legacyPeriods: serializePeriods(legacyPeriods),
+    campaignPeriodsAgree,
+    chillPeriodsAgree,
+    chillComparable,
+    plans,
+    chill,
+    mismatch: classicMismatch || chillMismatch,
+    reason: chillPeriodsAgree
+      ? classicMismatch || chillMismatch
+        ? 'dates agree but merchant lists diverged'
+        : 'dates and lists agree'
+      : 'chill dates differ, list drift is expected until both pages publish the same period',
+  };
+}
+
+function serializePeriods(periods) {
+  return {
+    chill: periods?.chill?.label || '',
+    campaign: periods?.campaign?.label || '',
+  };
+}
+
+function hubLooksDegraded(hubParsed, legacyParsed, compare) {
+  if (!hubParsed || !legacyParsed) return false;
+  if ((hubParsed.day || []).length + 5 < (legacyParsed.day || []).length) return true;
+  if (compare?.chillComparable && (hubParsed.chill || []).length < Math.max(15, (legacyParsed.chill || []).length * 0.6)) {
+    return true;
+  }
+  return CLASSIC_PLANS.some((plan) => (compare?.plans?.[plan]?.overlap || 0) < 0.5);
+}
+
+export function chooseRichartSources({ hubParsed, legacyParsed, hubPeriods, legacyPeriods, previous, today }) {
+  const compare =
+    hubParsed && legacyParsed
+      ? compareRichartSources(hubParsed, legacyParsed, hubPeriods, legacyPeriods, today)
+      : null;
+
+  let primary = hubParsed || legacyParsed;
+  let primaryName = hubParsed ? 'hub' : 'legacy';
+  if (hubParsed && legacyParsed && compare?.mismatch && hubLooksDegraded(hubParsed, legacyParsed, compare)) {
+    primary = legacyParsed;
+    primaryName = 'legacy';
+  } else if (!hubParsed && legacyParsed) {
+    primary = legacyParsed;
+    primaryName = 'legacy';
+  }
+
+  const out = { ...primary, schemeNames: { ...(primary.schemeNames || {}) } };
+  const hubChillActive = periodCovers(hubPeriods?.chill || hubParsed?.chillPeriod, today);
+  const legacyChillActive = periodCovers(legacyPeriods?.chill, today);
+
+  if (hubParsed && !hubChillActive) {
+    if (legacyParsed && legacyChillActive && legacyParsed.chill?.length) out.chill = legacyParsed.chill;
+    else if (Array.isArray(previous?.chill) && previous.chill.length) out.chill = previous.chill;
+    out.chillPending = hubParsed.chill;
+  } else if (primaryName === 'legacy' && hubParsed && hubChillActive && !compare?.mismatch) {
+    out.chill = hubParsed.chill;
+  }
+
+  if (hubParsed?.chillPeriod) out.chillPeriod = hubParsed.chillPeriod;
+  else if (legacyPeriods?.chill?.start) out.chillPeriod = legacyPeriods.chill;
+
+  out.sourceCompare = {
+    primary: primaryName,
+    ...(compare || {
+      mismatch: false,
+      reason: hubParsed ? 'legacy page unavailable' : 'hub page unavailable, used legacy backup',
+    }),
+  };
+  return out;
+}

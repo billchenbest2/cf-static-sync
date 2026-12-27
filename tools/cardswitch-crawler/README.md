@@ -2,10 +2,12 @@
 
 Richart benefits are discovered from the card hub feature list
 (`https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/`).
-The crawler follows the current 7+1 / Chill campaign link, parses either the legacy
-mkp layout or the CMS scheme table, and keeps the previous Chill merchant list until
-the published Chill period starts. If the hub or campaign layout cannot be parsed,
-it falls back to the legacy mkp page.
+The crawler follows the current 7+1 / Chill campaign link and also reads the legacy
+mkp page (`https://mkp.taishinbank.com.tw/s/2025/RichartCard_2025/index.html`).
+It checks each page's published dates before comparing merchant lists. If the Chill
+dates differ, list drift is treated as expected. If the dates agree but the lists
+diverge too far, the crawl keeps the healthier source and records `sourceCompare`.
+Until the hub Chill period starts, the current Chill merchants stay on the legacy list.
 
 Migrated from `CardSwitch/automation/github-crawler`.
 

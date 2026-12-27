@@ -41,8 +41,9 @@ import {
   pickRichartCouponLink,
   parseRichartBenefitHtml,
   parseRichartLinepayCouponHtml,
-  applyRichartChillEffectivePeriod,
   serializeRichartCrawl,
+  extractRichartPagePeriods,
+  chooseRichartSources,
 } from './richart-cms.mjs';
 
 const ROOT = path.resolve(process.cwd());
@@ -513,10 +514,14 @@ async function crawlCube() {
 }
 
 async function crawlRichart() {
-  const legacy = await readJsonFile('cards/builtin/taishin/data.json');
+  const previous = await readJsonFile('cards/builtin/taishin/data.json');
   const today = getTodayLocalDate();
-  let parsed = null;
-  let sourceUrl = '';
+  let hubParsed = null;
+  let hubPeriods = null;
+  let hubUrl = '';
+  let coupon = null;
+  let legacyParsed = null;
+  let legacyPeriods = null;
 
   try {
     const hubHtml = await fetchText(SOURCES.richartHub);
@@ -524,33 +529,61 @@ async function crawlRichart() {
     const scheme = pickRichartSchemeLink(links);
     if (!scheme?.url) throw new Error('richart hub: scheme link not found');
     const schemeHtml = await fetchText(scheme.url);
-    parsed = parseRichartBenefitHtml(schemeHtml);
-    sourceUrl = scheme.url;
-    console.log(`richart: using ${scheme.title} -> ${scheme.url}`);
+    hubParsed = parseRichartBenefitHtml(schemeHtml);
+    hubPeriods = extractRichartPagePeriods(schemeHtml);
+    if (hubParsed.chillPeriod) hubPeriods.chill = hubParsed.chillPeriod;
+    hubUrl = scheme.url;
+    console.log(`richart hub: ${scheme.title} -> ${scheme.url}`);
 
-    const coupon = pickRichartCouponLink(links);
-    if (coupon?.url) {
+    const couponLink = pickRichartCouponLink(links);
+    if (couponLink?.url) {
       try {
-        const couponHtml = await fetchText(coupon.url);
+        const couponHtml = await fetchText(couponLink.url);
         const linepayCoupon = parseRichartLinepayCouponHtml(couponHtml);
-        if (linepayCoupon) parsed.linepayCoupon = { ...linepayCoupon, sourceUrl: coupon.url };
+        if (linepayCoupon) coupon = { ...linepayCoupon, sourceUrl: couponLink.url };
       } catch (error) {
         console.warn(`richart coupon skipped: ${error?.message || error}`);
       }
     }
   } catch (error) {
-    console.warn(`richart hub/campaign failed, fallback legacy page: ${error?.message || error}`);
-    const html = await fetchText(SOURCES.richartLegacy);
-    parsed = parseRichartHtml(html);
-    sourceUrl = SOURCES.richartLegacy;
+    console.warn(`richart hub/campaign failed: ${error?.message || error}`);
   }
 
-  const effective = applyRichartChillEffectivePeriod(parsed, legacy || {}, today);
-  if (effective.chillPending) {
+  try {
+    const legacyHtml = await fetchText(SOURCES.richartLegacy);
+    legacyParsed = parseRichartHtml(legacyHtml);
+    legacyPeriods = extractRichartPagePeriods(legacyHtml);
+    console.log(`richart legacy: ${SOURCES.richartLegacy}`);
+  } catch (error) {
+    console.warn(`richart legacy page failed: ${error?.message || error}`);
+  }
+
+  if (!hubParsed && !legacyParsed) throw new Error('richart parse failed: hub and legacy sources unavailable');
+
+  const chosen = chooseRichartSources({
+    hubParsed,
+    legacyParsed,
+    hubPeriods,
+    legacyPeriods,
+    previous: previous || {},
+    today,
+  });
+  if (coupon) chosen.linepayCoupon = coupon;
+  if (chosen.chillPending) {
     console.log('richart: Chill list not yet effective, keeping current chill merchants');
   }
-  const merged = mergeRichartWithLegacy(serializeRichartCrawl(effective, sourceUrl), legacy || {});
-  return merged;
+  const compare = chosen.sourceCompare || {};
+  console.log(
+    `richart compare: primary=${compare.primary} mismatch=${Boolean(compare.mismatch)} ${compare.reason || ''}`,
+  );
+  if (compare.mismatch) {
+    await sendTelegram(
+      `Richart source mismatch\nprimary=${compare.primary}\n${compare.reason || ''}\nhub chill ${compare.hubPeriods?.chill || '-'} / legacy chill ${compare.legacyPeriods?.chill || '-'}`,
+    );
+  }
+
+  const sourceUrl = compare.primary === 'legacy' ? SOURCES.richartLegacy : hubUrl || SOURCES.richartLegacy;
+  return mergeRichartWithLegacy(serializeRichartCrawl(chosen, sourceUrl), previous || {});
 }
 
 async function crawlUnicard() {

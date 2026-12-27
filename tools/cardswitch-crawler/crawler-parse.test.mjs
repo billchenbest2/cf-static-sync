@@ -51,6 +51,9 @@ import {
   pickRichartCouponLink,
   parseRichartCmsHtml,
   applyRichartChillEffectivePeriod,
+  extractRichartPagePeriods,
+  compareRichartSources,
+  chooseRichartSources,
 } from './richart-cms.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -439,6 +442,84 @@ describe('crawler parsers — fixture tests', () => {
     assert.deepEqual(before.chill, legacy.chill);
     const after = applyRichartChillEffectivePeriod(parsed, legacy, new Date(2027, 0, 1));
     assert.ok(after.chill.some((row) => row[0] === '壽司郎'));
+  });
+
+  it('richart compare: chill drift is expected when the two pages publish different dates', () => {
+    const hub = parseRichartCmsHtml(readFixture('richart-cms-scheme.html'));
+    const legacy = {
+      chill: [['CAFE ACME', '10%'], ['海底撈', '10%']],
+      pay: hub.pay,
+      day: hub.day,
+      big: hub.big,
+      eat: hub.eat,
+      digital: hub.digital,
+      travel: hub.travel,
+    };
+    const compare = compareRichartSources(
+      hub,
+      legacy,
+      { chill: hub.chillPeriod, campaign: { label: '2026/7/1~2027/12/31' } },
+      { chill: { label: '2026/7/8~2026/12/31' }, campaign: { label: '2026/7/1~2027/12/31' } },
+      new Date(2026, 11, 27),
+    );
+    assert.equal(compare.chillPeriodsAgree, false);
+    assert.equal(compare.mismatch, false);
+    assert.ok(compare.plans.day.overlap >= 0.8);
+  });
+
+  it('richart compare: flags mismatch when dates agree but lists diverged', () => {
+    const hub = {
+      chill: [['壽司郎', '10%']],
+      pay: [['全家']],
+      day: [['萬家福']],
+      big: [['新光三越']],
+      eat: [['錢櫃']],
+      digital: [['momo']],
+      travel: [['長榮航空']],
+    };
+    const legacy = {
+      chill: [['CAFE ACME', '10%'], ['海底撈', '10%'], ['屋馬燒肉', '10%']],
+      pay: [['全家'], ['7-11'], ['康是美']],
+      day: [['萬家福'], ['樂家康'], ['大買家'], ['LOPIA']],
+      big: [['新光三越'], ['遠東SOGO'], ['台北101']],
+      eat: [['錢櫃'], ['好樂迪'], ['王品瘋Pay']],
+      digital: [['momo'], ['蝦皮'], ['PChome']],
+      travel: [['長榮航空'], ['中華航空'], ['星宇航空']],
+    };
+    const period = {
+      start: new Date(2027, 0, 1),
+      end: new Date(2027, 2, 31),
+      label: '2027/1/1~2027/3/31',
+    };
+    const compare = compareRichartSources(
+      hub,
+      legacy,
+      { chill: period, campaign: { label: '2026/7/1~2027/12/31' } },
+      { chill: period, campaign: { label: '2026/7/1~2027/12/31' } },
+      new Date(2027, 0, 2),
+    );
+    assert.equal(compare.mismatch, true);
+    const chosen = chooseRichartSources({
+      hubParsed: hub,
+      legacyParsed: legacy,
+      hubPeriods: { chill: period },
+      legacyPeriods: { chill: period },
+      previous: {},
+      today: new Date(2027, 0, 2),
+    });
+    assert.equal(chosen.sourceCompare.primary, 'legacy');
+    assert.ok(chosen.day.some((row) => row[0] === '樂家康'));
+  });
+
+  it('richart periods: reads legacy Chill window and CMS campaign window', () => {
+    const legacy = extractRichartPagePeriods(
+      '活動期間：2025/9/1–2025/12/31之消費適用 2026/7/8 - 2026/12/31 快樂上市 注意事項 活動期間：2026/7/1-2027/12/31',
+    );
+    const hub = extractRichartPagePeriods('活動期間： 2026/7/1 – 2027/12/31 之消費適用 *活動期間：2027/1/1 －2027/3/31，可到 Richart Life App 切換');
+    assert.equal(legacy.chill.label, '2026/7/8~2026/12/31');
+    assert.equal(legacy.campaign.label, '2026/7/1~2027/12/31');
+    assert.equal(hub.campaign.label, '2026/7/1~2027/12/31');
+    assert.equal(hub.chill.label, '2027/1/1~2027/3/31');
   });
 
   it('unicard: preview heading still selects the 2027 list on Jan 1', () => {
