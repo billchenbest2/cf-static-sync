@@ -1,22 +1,16 @@
 {
-  "updatedAt": "2026-08-30T07:33:16.289Z",
+  "updatedAt": "2026-12-30T18:21:07.199Z",
   "items": [
     {
       "airline": "長榮航空",
-      "plan": "世界卡",
-      "cost_points": 300,
-      "redeemed_miles": 1000
-    },
-    {
-      "airline": "長榮航空",
-      "plan": "其他卡",
-      "cost_points": 360,
+      "plan": "全卡別(含世界卡)",
+      "cost_points": 380,
       "redeemed_miles": 1000
     },
     {
       "airline": "中華航空",
-      "plan": "世界卡",
-      "cost_points": 720,
+      "plan": "全卡別(含世界卡)",
+      "cost_points": 1000,
       "redeemed_miles": 1000
     },
     {
@@ -27,8 +21,8 @@
     },
     {
       "airline": "國泰航空",
-      "plan": "世界卡",
-      "cost_points": 300,
+      "plan": "全卡別(含世界卡)",
+      "cost_points": 390,
       "redeemed_miles": 1000
     },
     {
@@ -44,45 +38,9 @@
       "redeemed_miles": 1000
     },
     {
-      "airline": "聯航前程萬里飛行計劃",
+      "airline": "藍天飛行",
       "plan": "全卡別",
-      "cost_points": 510,
-      "redeemed_miles": 1000
-    },
-    {
-      "airline": "法航荷航藍天飛行",
-      "plan": "全卡別",
-      "cost_points": 340,
-      "redeemed_miles": 1000
-    },
-    {
-      "airline": "加航Aeroplan",
-      "plan": "全卡別",
-      "cost_points": 510,
-      "redeemed_miles": 1000
-    },
-    {
-      "airline": "阿提哈德貴賓計劃",
-      "plan": "全卡別",
-      "cost_points": 420,
-      "redeemed_miles": 1000
-    },
-    {
-      "airline": "亞航獎勵",
-      "plan": "全卡別",
-      "cost_points": 250,
-      "redeemed_miles": 1000
-    },
-    {
-      "airline": "英國航空 Club",
-      "plan": "全卡別",
-      "cost_points": 450,
-      "redeemed_miles": 1000
-    },
-    {
-      "airline": "卡達航空貴賓俱樂部",
-      "plan": "全卡別",
-      "cost_points": 480,
+      "cost_points": 500,
       "redeemed_miles": 1000
     },
     {
@@ -108,24 +66,6 @@
       "plan": "全卡別",
       "cost_points": 250,
       "redeemed_miles": 1000
-    },
-    {
-      "airline": "泰國國際航空",
-      "plan": "全卡別",
-      "cost_points": 450,
-      "redeemed_miles": 1000
-    },
-    {
-      "airline": "新加坡航空KrisFlyer",
-      "plan": "全卡別",
-      "cost_points": 620,
-      "redeemed_miles": 1000
-    },
-    {
-      "airline": "香格里拉會",
-      "plan": "全卡別",
-      "cost_points": 550,
-      "redeemed_miles": 250
     }
   ]
 }

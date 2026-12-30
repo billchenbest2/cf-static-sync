@@ -2,6 +2,7 @@
   "mode": "preview",
   "outputRoot": "/home/runner/work/cf-static-sync/cf-static-sync/data/cardswitch",
   "updated": [
+    "miles_data/cathay_miles_data.json",
     "data-versions.json"
   ],
   "unchanged": [
@@ -14,14 +15,14 @@
     "cards/builtin/esunStarlux/data.json",
     "cards/builtin/hsbcTravel/data.json",
     "cards/builtin/ctbcCal/data.json",
-    "cards/builtin/dbsAov/data.json",
     "miles_data/taishin_miles_data.json",
     "miles_data/esun_miles_data.json",
-    "miles_data/cathay_miles_data.json",
     "miles_data/openpoint_miles_data.json",
-    "miles_data/dbs_miles_data.json",
     "miles_data/hsbc_miles_data.json"
   ],
-  "skipped": [],
-  "finishedAt": "2026-12-29T18:21:05.530Z"
+  "skipped": [
+    "cards/builtin/dbsAov/data.json",
+    "miles_data/dbs_miles_data.json"
+  ],
+  "finishedAt": "2026-12-30T18:21:07.206Z"
 }
