@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-15T21:23:40.897Z",
+  "updatedAt": "2027-01-01T01:17:25.568Z",
   "merchants": [
     {
       "name": "王品集團",
@@ -212,27 +212,12 @@
       "note": "官方通路"
     },
     {
-      "name": "三井OUTLET",
+      "name": "MITSUI OUTLET PARK",
       "category": "餐飲",
       "note": "官方通路"
     },
     {
-      "name": "微風南山",
-      "category": "餐飲",
-      "note": "官方通路"
-    },
-    {
-      "name": "微風南京",
-      "category": "餐飲",
-      "note": "官方通路"
-    },
-    {
-      "name": "微風信義",
-      "category": "餐飲",
-      "note": "官方通路"
-    },
-    {
-      "name": "微風松高",
+      "name": "Mitsui Shopping Park LaLaport",
       "category": "餐飲",
       "note": "官方通路"
     },
@@ -247,7 +232,17 @@
       "note": "官方通路"
     },
     {
+      "name": "漢神百貨",
+      "category": "餐飲",
+      "note": "官方通路"
+    },
+    {
       "name": "漢神巨蛋",
+      "category": "餐飲",
+      "note": "官方通路"
+    },
+    {
+      "name": "台中漢神洲際購物廣場",
       "category": "餐飲",
       "note": "官方通路"
     },
@@ -262,7 +257,7 @@
       "note": "官方通路"
     },
     {
-      "name": "SKM Park Outlets 高雄草衙",
+      "name": "SKM Park高雄草衙",
       "category": "餐飲",
       "note": "官方通路"
     },
@@ -303,16 +298,6 @@
     },
     {
       "name": "夢時代購物中心",
-      "category": "餐飲",
-      "note": "官方通路"
-    },
-    {
-      "name": "LaLaport台中",
-      "category": "餐飲",
-      "note": "官方通路"
-    },
-    {
-      "name": "LaLaport南港",
       "category": "餐飲",
       "note": "官方通路"
     },
@@ -362,17 +347,37 @@
       "note": "官方通路"
     },
     {
-      "name": "漢神名店百貨",
-      "category": "餐飲",
-      "note": "官方通路"
-    },
-    {
       "name": "義大世界購物廣場",
       "category": "餐飲",
       "note": "官方通路"
     },
     {
       "name": "台茂購物中心",
+      "category": "餐飲",
+      "note": "官方通路"
+    },
+    {
+      "name": "BELLAVITA",
+      "category": "餐飲",
+      "note": "官方通路"
+    },
+    {
+      "name": "宏匯廣場",
+      "category": "餐飲",
+      "note": "官方通路"
+    },
+    {
+      "name": "義享時尚廣場",
+      "category": "餐飲",
+      "note": "官方通路"
+    },
+    {
+      "name": "NOKE忠泰樂生活",
+      "category": "餐飲",
+      "note": "官方通路"
+    },
+    {
+      "name": "明曜百貨",
       "category": "餐飲",
       "note": "官方通路"
     },
@@ -417,27 +422,12 @@
       "note": "官方通路"
     },
     {
-      "name": "三井OUTLET",
+      "name": "MITSUI OUTLET PARK",
       "category": "購物",
       "note": "官方通路"
     },
     {
-      "name": "微風南山",
-      "category": "購物",
-      "note": "官方通路"
-    },
-    {
-      "name": "微風南京",
-      "category": "購物",
-      "note": "官方通路"
-    },
-    {
-      "name": "微風信義",
-      "category": "購物",
-      "note": "官方通路"
-    },
-    {
-      "name": "微風松高",
+      "name": "Mitsui Shopping Park LaLaport",
       "category": "購物",
       "note": "官方通路"
     },
@@ -452,7 +442,17 @@
       "note": "官方通路"
     },
     {
+      "name": "漢神百貨",
+      "category": "購物",
+      "note": "官方通路"
+    },
+    {
       "name": "漢神巨蛋",
+      "category": "購物",
+      "note": "官方通路"
+    },
+    {
+      "name": "台中漢神洲際購物廣場",
       "category": "購物",
       "note": "官方通路"
     },
@@ -467,7 +467,7 @@
       "note": "官方通路"
     },
     {
-      "name": "KM Park Outlets 高雄草衙",
+      "name": "SKM Park高雄草衙",
       "category": "購物",
       "note": "官方通路"
     },
@@ -508,16 +508,6 @@
     },
     {
       "name": "夢時代購物中心",
-      "category": "購物",
-      "note": "官方通路"
-    },
-    {
-      "name": "LaLaport台中",
-      "category": "購物",
-      "note": "官方通路"
-    },
-    {
-      "name": "LaLaport南港",
       "category": "購物",
       "note": "官方通路"
     },
@@ -567,27 +557,12 @@
       "note": "官方通路"
     },
     {
-      "name": "漢神名店百貨",
-      "category": "購物",
-      "note": "官方通路"
-    },
-    {
       "name": "義大世界購物廣場",
       "category": "購物",
       "note": "官方通路"
     },
     {
       "name": "台茂購物中心",
-      "category": "購物",
-      "note": "官方通路"
-    },
-    {
-      "name": "寶雅",
-      "category": "購物",
-      "note": "官方通路"
-    },
-    {
-      "name": "無印良品",
       "category": "購物",
       "note": "官方通路"
     },
@@ -613,11 +588,6 @@
     },
     {
       "name": "明曜百貨",
-      "category": "購物",
-      "note": "官方通路"
-    },
-    {
-      "name": "漢神洲際購物廣場",
       "category": "購物",
       "note": "官方通路"
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:51:27.839Z",
+  "updatedAt": "2027-01-01T01:16:42.675Z",
   "chill": [
     [
       "詹記麻辣火鍋",
@@ -43,10 +43,6 @@
     ],
     [
       "BRUN 不然",
-      "10%"
-    ],
-    [
-      "CAFE ACME",
       "10%"
     ],
     [
@@ -94,11 +90,11 @@
       "10%"
     ],
     [
-      "台灣代駕(10/1起新增)",
+      "台灣代駕",
       "10%"
     ],
     [
-      "Motodomo 愛車管家(10/1起新增)",
+      "Motodomo 愛車管家",
       "10%"
     ],
     [
@@ -126,6 +122,30 @@
       "10%"
     ],
     [
+      "可不可熟成茶行",
+      "10%"
+    ],
+    [
+      "一沐日",
+      "10%"
+    ],
+    [
+      "大茗本位製茶堂",
+      "10%"
+    ],
+    [
+      "青山-青茶專業製作",
+      "10%"
+    ],
+    [
+      "季緣",
+      "10%"
+    ],
+    [
+      "路易莎咖啡LOUISA COFFEE",
+      "10%"
+    ],
+    [
       "CAFE!N",
       "10%"
     ],
@@ -138,12 +158,48 @@
       "10%"
     ],
     [
-      "饗饗 INPARADISE",
-      "5%"
+      "万茶川",
+      "10%"
     ],
     [
-      "NAGOMI",
-      "5%"
+      "平安京茶事",
+      "10%"
+    ],
+    [
+      "Aki Matcha Bar",
+      "10%"
+    ],
+    [
+      "Orii Matcha",
+      "10%"
+    ],
+    [
+      "Naka Matcha",
+      "10%"
+    ],
+    [
+      "壽司郎",
+      "10%"
+    ],
+    [
+      "藏壽司",
+      "10%"
+    ],
+    [
+      "起家雞",
+      "10%"
+    ],
+    [
+      "bb.q CHICKEN",
+      "10%"
+    ],
+    [
+      "橋村炸雞",
+      "10%"
+    ],
+    [
+      "The Slice Shop",
+      "10%"
     ],
     [
       "WEVERSE",
@@ -206,16 +262,32 @@
       "5%"
     ],
     [
-      "Pinkoi(10/1起新增)",
+      "寵物公園",
       "5%"
     ],
     [
-      "Apple 直營(含官網)",
-      "3.3%"
+      "魚中魚寵物水族",
+      "5%"
     ],
     [
-      "Studio A(含Straight A)",
-      "3.3%"
+      "東森寵物雲",
+      "5%"
+    ],
+    [
+      "汪喵星球",
+      "5%"
+    ],
+    [
+      "怪獸部落",
+      "5%"
+    ],
+    [
+      "寵物好事",
+      "5%"
+    ],
+    [
+      "寵物樂園",
+      "5%"
     ],
     [
       "DJI",
@@ -226,15 +298,7 @@
       "3.3%"
     ],
     [
-      "GoPro",
-      "3.3%"
-    ],
-    [
       "蝦皮",
-      "3.3%"
-    ],
-    [
-      "淘寶",
       "3.3%"
     ],
     [
@@ -306,27 +370,31 @@
       "5%"
     ],
     [
-      "PUMA",
-      "5%"
-    ],
-    [
-      "Onitsuka Tiger",
-      "5%"
-    ],
-    [
       "Nike",
       "5%"
     ],
     [
-      "HOKA",
-      "5%"
-    ],
-    [
-      "Salomon",
-      "5%"
-    ],
-    [
       "lululemon",
+      "5%"
+    ],
+    [
+      "Pinkoi",
+      "5%"
+    ],
+    [
+      "HAY",
+      "5%"
+    ],
+    [
+      "瑪黑家居",
+      "5%"
+    ],
+    [
+      "眠豆腐",
+      "5%"
+    ],
+    [
+      "UR LIVING",
       "5%"
     ]
   ],
@@ -909,12 +977,12 @@
       "campaign": "2026/7/1~2027/12/31"
     },
     "legacyPeriods": {
-      "chill": "2026/7/8~2026/12/31",
-      "campaign": "2026/7/1~2027/12/31"
+      "chill": "2027/1/1~2027/3/31",
+      "campaign": "2027/1/1~2027/12/31"
     },
-    "campaignPeriodsAgree": true,
-    "chillPeriodsAgree": false,
-    "chillComparable": false,
+    "campaignPeriodsAgree": false,
+    "chillPeriodsAgree": true,
+    "chillComparable": true,
     "plans": {
       "pay": {
         "hub": 19,
@@ -963,38 +1031,13 @@
     },
     "chill": {
       "hub": 99,
-      "legacy": 82,
-      "overlap": 0.645,
-      "onlyHub": [
-        "可不可熟成茶行",
-        "一沐日",
-        "大茗本位製茶堂",
-        "青山-青茶專業製作",
-        "季緣",
-        "路易莎咖啡louisacoffee",
-        "万茶川",
-        "平安京茶事",
-        "akimatchabar",
-        "oriimatcha",
-        "nakamatcha",
-        "壽司郎"
-      ],
-      "onlyLegacy": [
-        "cafeacme",
-        "饗饗inparadise",
-        "nagomi",
-        "apple直營",
-        "studioa",
-        "gopro",
-        "淘寶",
-        "puma",
-        "onitsukatiger",
-        "hoka",
-        "salomon"
-      ]
+      "legacy": 99,
+      "overlap": 1,
+      "onlyHub": [],
+      "onlyLegacy": []
     },
     "mismatch": false,
-    "reason": "chill dates differ, list drift is expected until both pages publish the same period"
+    "reason": "dates and lists agree"
   },
   "linepayCoupon": {
     "rate": "0.7%",
