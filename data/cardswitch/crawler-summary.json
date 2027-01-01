@@ -14,14 +14,15 @@
     "cards/builtin/esunStarlux/data.json",
     "cards/builtin/hsbcTravel/data.json",
     "cards/builtin/ctbcCal/data.json",
-    "cards/builtin/dbsAov/data.json",
     "miles_data/taishin_miles_data.json",
     "miles_data/esun_miles_data.json",
     "miles_data/cathay_miles_data.json",
     "miles_data/openpoint_miles_data.json",
-    "miles_data/dbs_miles_data.json",
     "miles_data/hsbc_miles_data.json"
   ],
-  "skipped": [],
-  "finishedAt": "2027-01-01T01:31:23.832Z"
+  "skipped": [
+    "cards/builtin/dbsAov/data.json",
+    "miles_data/dbs_miles_data.json"
+  ],
+  "finishedAt": "2027-01-01T18:22:52.688Z"
 }
