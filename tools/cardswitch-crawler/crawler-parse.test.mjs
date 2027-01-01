@@ -223,7 +223,7 @@ describe('crawler parsers — fixture tests', () => {
 
   it('cube: excludes campaign-period promo lines from merchant lists', () => {
     const model = JSON.parse(readFixture('cube-campaign-snippet.model.json'));
-    const out = parseCubeModel(model.root);
+    const out = parseCubeModel(model.root, new Date(2026, 5, 15));
     const names = out.fun.map((x) => x[0]);
     assert.ok(names.includes('新光三越'));
     assert.ok(!names.some((n) => /外出用餐|美食家|前往活動網頁/.test(n)));
