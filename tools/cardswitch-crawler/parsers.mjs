@@ -763,6 +763,118 @@ export function normalizeCtbcOfferPeriod(periodStr) {
   return s;
 }
 
+const CTBC_LINEPAY_PAGE_CATEGORIES = {
+  food: { id: 'food', name: '脆饗食' },
+  shopping: { id: 'shopping', name: '脆好購' },
+  fashion: { id: 'fashion', name: '脆時尚' },
+  life: { id: 'life', name: '脆慢活' },
+  transport: { id: 'transport', name: '任我行' },
+  sport: { id: 'sport', name: '動起來' },
+  pet: { id: 'pet', name: '脆萌寵' },
+  travel: { id: 'travel', name: '脆自遊' },
+};
+
+export function looksLikeCtbcLinepayHtml(html) {
+  const s = String(html || '');
+  return /card-list__item/.test(s) || /store-table__data/.test(s) || /tab-content__item/.test(s);
+}
+
+function ctbcLinepayCategoryFromHtml(html, sourceUrl) {
+  const body = String(html || '').match(/<body[^>]*class=["']([^"']+)["']/i)?.[1] || '';
+  const fromBody = body.match(/page-(food|shopping|fashion|life|transport|sport|pet|travel)/i)?.[1];
+  const fromUrl = String(sourceUrl || '').match(/page_(food|shopping|fashion|life|transport|sport|pet|travel)\.html/i)?.[1];
+  return CTBC_LINEPAY_PAGE_CATEGORIES[fromBody || fromUrl] || { id: fromBody || fromUrl || 'unknown', name: fromBody || fromUrl || '' };
+}
+
+function parseCtbcLinepayLightboxes(html) {
+  const byId = new Map();
+  const byName = new Map();
+  const re = /<dialog[^>]*\bid=["']([^"']+)["'][^>]*>([\s\S]*?)<\/dialog>/gi;
+  let match;
+  while ((match = re.exec(String(html || '')))) {
+    const id = match[1];
+    if (!/^lightbox_/i.test(id)) continue;
+    const block = match[2];
+    const dateText = normalizeText((block.match(/lightbox__date[^>]*>([\s\S]*?)<\/p>/i) || [])[1] || '');
+    const period = normalizeCtbcOfferPeriod(dateText.replace(/^活動期間\s*[:：]\s*/, ''));
+    const title = normalizeText((block.match(/<h3[^>]*>([\s\S]*?)<\/h3>/i) || [])[1] || '');
+    const name = title.replace(/\s*享[\s\S]*$/, '').trim();
+    const info = { id, period, name, title };
+    byId.set(id, info);
+    if (name && !byName.has(name)) byName.set(name, info);
+  }
+  return { byId, byName };
+}
+
+function parseCtbcLinepayCardHtml(html, sourceUrl = '') {
+  const category = ctbcLinepayCategoryFromHtml(html, sourceUrl);
+  const boxes = parseCtbcLinepayLightboxes(html);
+  const merchantMap = new Map();
+  const items = String(html || '').split(/<li[^>]*class=["'][^"']*card-list__item[^"']*["']/i).slice(1);
+  for (const item of items) {
+    const name =
+      normalizeText((item.match(/<img[^>]*alt=["']([^"']+)["']/i) || [])[1] || '') ||
+      normalizeText((item.match(/card__title[^>]*>([\s\S]*?)<\/h2>/i) || [])[1] || '').replace(/享$/, '');
+    if (!name) continue;
+    const offerText = normalizeText((item.match(/card__main[^>]*>([\s\S]*?)<\/p>/i) || [])[1] || '');
+    const noticeText = normalizeText((item.match(/card__text[^>]*>([\s\S]*?)<\/p>/i) || [])[1] || '');
+    const href = (item.match(/href=["']([^"']+)["']/i) || [])[1] || '';
+    const lightboxId = href.startsWith('#') ? href.slice(1) : '';
+    const box = (lightboxId && boxes.byId.get(lightboxId)) || boxes.byName.get(name) || null;
+    const period = box?.period || '';
+    let detailUrl = '';
+    if (box?.id) {
+      detailUrl = resolveCtbcLinepayDetailUrl('#' + box.id, sourceUrl);
+    } else {
+      detailUrl = resolveCtbcLinepayDetailUrl(href, sourceUrl);
+    }
+    const ratePercent = extractMaxPercent(offerText + ' ' + (box?.title || ''));
+    const entry = merchantMap.get(name) || { name, keywords: [name], offers: [] };
+    const offer = {
+      categoryId: category.id,
+      categoryName: category.name || category.id,
+      period,
+      offerText,
+      noticeText,
+      limitText: extractLimitText(noticeText + '\n' + offerText),
+      limitPeriod: extractLimitPeriod(noticeText + '\n' + offerText),
+      ratePercent,
+    };
+    if (detailUrl) offer.detailUrl = detailUrl;
+    entry.offers.push(offer);
+    merchantMap.set(name, entry);
+  }
+  const merchants = Array.from(merchantMap.values());
+  if (!merchants.length) throw new Error('ctbcLinepay parse failed: empty');
+  return {
+    updatedAt: new Date().toISOString(),
+    sourceUrl,
+    merchants,
+  };
+}
+
+export function mergeCtbcLinepayParsed(parts, sourceUrl = '') {
+  const merchantMap = new Map();
+  for (const part of parts || []) {
+    for (const merchant of part?.merchants || []) {
+      const entry = merchantMap.get(merchant.name) || {
+        name: merchant.name,
+        keywords: merchant.keywords || [merchant.name],
+        offers: [],
+      };
+      entry.offers.push(...(merchant.offers || []));
+      merchantMap.set(merchant.name, entry);
+    }
+  }
+  const merchants = Array.from(merchantMap.values());
+  if (!merchants.length) throw new Error('ctbcLinepay parse failed: empty');
+  return {
+    updatedAt: new Date().toISOString(),
+    sourceUrl,
+    merchants,
+  };
+}
+
 /** Resolve store name link from CTBC LINE Pay store.html (absolute or relative to source page). */
 export function resolveCtbcLinepayDetailUrl(href, sourceUrl = '') {
   const raw = String(href || '').trim();
@@ -779,6 +891,9 @@ export function resolveCtbcLinepayDetailUrl(href, sourceUrl = '') {
 }
 
 export function parseCtbcLinepayHtml(html, sourceUrl = '') {
+  if (/card-list__item/.test(String(html || '')) && /card__title/.test(String(html || ''))) {
+    return parseCtbcLinepayCardHtml(html, sourceUrl);
+  }
   const sections = [];
   const parts = String(html).split(/<div[^>]*class=["'][^"']*tab-content__item[^"']*["']/i);
   for (let i = 1; i < parts.length; i++) {
@@ -2109,6 +2224,21 @@ export function mergeCubeWithLegacy(parsed, legacy = {}, now = new Date()) {
     const carry = legacy[key].filter((row) => cubeRowPeriodRange(row) && isActive(row) && !seen.has(JSON.stringify(row)));
     if (carry.length) out[key] = [...carry, ...list];
   }
+
+  // Drop leftover legacy-only plans whose rows have all expired.
+  for (const [key, list] of Object.entries(out)) {
+    if (key === 'schemeNames' || key === 'linepay' || key === 'updatedAt') continue;
+    if (!Array.isArray(list) || key in parsed) continue;
+    const kept = list.filter((row) => {
+      const range = cubeRowPeriodRange(row);
+      return !range || (range.start <= today && today <= range.end);
+    });
+    if (kept.length) out[key] = kept;
+    else {
+      delete out[key];
+      if (out.schemeNames) delete out.schemeNames[key];
+    }
+  }
   return out;
 }
 
@@ -2548,7 +2678,7 @@ function parseCtbcCalJsonLdOffers(html) {
 }
 
 export function isCtbcBotChallengeHtml(html) {
-  if (looksLikeCtbcCalHtml(html)) return false;
+  if (looksLikeCtbcCalHtml(html) || looksLikeCtbcLinepayHtml(html)) return false;
   const s = String(html || '');
   return (
     /\/4QbVtADbnLVIc\//.test(s)

@@ -17,6 +17,8 @@ import {
   extractPlanDefaultPercent,
   normalizeCtbcOfferPeriod,
   parseCtbcLinepayHtml,
+  mergeCtbcLinepayParsed,
+  isCtbcBotChallengeHtml,
   validateParsedOutput,
   formatEsunPlanText,
   parseEsunMilesEntries,
@@ -96,6 +98,14 @@ describe('crawler parsers — fixture tests', () => {
     assert.deepEqual(dec.select, [cur]);
     const jan = mergeCubeWithLegacy(parsed, dec, new Date('2027-01-01T01:00:00Z'));
     assert.deepEqual(jan.fun, [next]);
+    const expiredLegacy = {
+      fun: [next],
+      japanrewards: [['日本實體消費', '3.5%', '適用期間：2026/10/1~2026/11/30']],
+      schemeNames: { fun: '樂饗購', japanrewards: '秋日遊' },
+    };
+    const cleaned = mergeCubeWithLegacy({ fun: [next] }, expiredLegacy, new Date('2027-01-01T01:00:00Z'));
+    assert.equal(cleaned.japanrewards, undefined);
+    assert.equal(cleaned.schemeNames.japanrewards, undefined);
   });
 
   it('hsbc: expands parenthesized brand lists (no broken names)', () => {
@@ -672,6 +682,43 @@ describe('crawler parsers — repo data invariants', () => {
     assert.equal(out.merchants[0].offers[0].noticeText, '限以刷卡支付(行動支付不適用)');
     assert.equal(out.merchants[0].offers[0].detailUrl,
       'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_caesarpark');
+  });
+
+  it('ctbcLinepay: parses 2027 card-list category pages', () => {
+    const html = `
+      <html><body class="page-partner page-food">
+      <ul class="card-list">
+        <li class="card-list__item"><article class="card">
+          <div class="card__logo"><img alt="foodpanda"></div>
+          <div class="card__body"><h2 class="card__title">foodpanda享</h2>
+            <p class="card__main">消費滿額折扣</p>
+            <p class="card__text">折扣需輸入指定代碼</p>
+            <div class="card__footer"><a href="#lightbox_foodpanda">活動詳情</a></div>
+          </div>
+        </article></li>
+      </ul>
+      <dialog class="lightbox" id="lightbox_foodpanda">
+        <p class="lightbox__date">活動期間：2027/1/1~2027/12/31</p>
+        <h3>foodpanda<span> 享折扣</span></h3>
+      </dialog>
+      </body></html>`;
+    const sourceUrl = 'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html';
+    const out = parseCtbcLinepayHtml(html, sourceUrl);
+    assert.equal(out.merchants.length, 1);
+    assert.equal(out.merchants[0].name, 'foodpanda');
+    assert.equal(out.merchants[0].offers[0].period, '2027/1/1~2027/12/31');
+    assert.equal(out.merchants[0].offers[0].categoryId, 'food');
+    assert.equal(
+      out.merchants[0].offers[0].detailUrl,
+      'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_foodpanda',
+    );
+    const merged = mergeCtbcLinepayParsed([out], sourceUrl);
+    assert.equal(merged.merchants.length, 1);
+  });
+
+  it('ctbc: real LINE Pay pages with WAF scripts are not treated as challenge-only', () => {
+    const html = '<script src="/4QbVtADbnLVIc/x.js" r="m"></script><li class="card-list__item"><h2 class="card__title">foodpanda享</h2></li>';
+    assert.equal(isCtbcBotChallengeHtml(html), false);
   });
 
   it('cathay miles_data passes row validation', () => {

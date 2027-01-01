@@ -1,3 +1,4 @@
+import dns from 'node:dns';
 import fs from 'node:fs/promises';
 import https from 'node:https';
 import path from 'node:path';
@@ -20,6 +21,7 @@ import {
   DBS_MILES_PAGE_CONFIG,
   validateParsedOutput,
   mergeCubeWithLegacy,
+  mergeCtbcLinepayParsed,
   mergeCathayAsiaMilesWithLegacy,
   stampUpdatedAt,
   shouldRewriteManagedJson,
@@ -46,6 +48,8 @@ import {
   chooseRichartSources,
 } from './richart-cms.mjs';
 
+dns.setDefaultResultOrder('ipv4first');
+
 const ROOT = path.resolve(process.cwd());
 const OUTPUT_ROOT = process.env.CRAWLER_OUTPUT_DIR
   ? path.resolve(process.env.CRAWLER_OUTPUT_DIR)
@@ -67,6 +71,16 @@ const SOURCES = {
     'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard',
   ctbcLinepay:
     'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html',
+  ctbcLinepayPages: [
+    'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html',
+    'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html',
+    'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html',
+    'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html',
+    'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html',
+    'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html',
+    'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html',
+    'https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html',
+  ],
   hsbc: 'https://www.hsbc.com.tw/credit-cards/products/liveplus/',
   taishinMiles:
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vTWMlf7b4nsU3YseeBEM9HQHBLYd5wL0YueDuI9uJP5yIsduWVcxYeq8zUyJFOTdsUdGJLVlS94yLjw/pubhtml/sheet?headers=false&gid=1389283058',
@@ -251,7 +265,9 @@ async function fetchWithRetry(url, init = {}, options = {}) {
         const reason =
           error?.name === 'AbortError'
             ? `timeout after ${timeoutMs}ms`
-            : error?.message || error;
+            : [error?.message || error, error?.cause?.code || error?.cause?.message || '']
+                .filter(Boolean)
+                .join(' / ');
         console.warn(`[fetch retry ${attempt}/${retries}] ${url}: ${reason}`);
         await sleep(retryDelayMs * attempt);
         continue;
@@ -294,7 +310,7 @@ function getTextWithLenientHttps(url, headers = {}) {
       },
     );
     req.on('error', reject);
-    req.setTimeout(30000, () => {
+    req.setTimeout(45000, () => {
       req.destroy(new Error(`getTextWithLenientHttps timeout ${url}`));
     });
     req.end();
@@ -307,12 +323,33 @@ async function fetchText(url, options = {}) {
   };
   try {
     const resp = await fetchWithRetry(url, init, options);
+    if (resp.status === 403 && init.headers?.['User-Agent'] !== 'Mozilla/5.0') {
+      console.warn(`[fetchText retry simple UA] ${url}: HTTP 403`);
+      return fetchText(url, {
+        ...options,
+        headers: { ...(options.headers || {}), 'User-Agent': 'Mozilla/5.0' },
+      });
+    }
     if (!resp.ok) throw new Error(`fetchText failed ${resp.status} ${url}`);
     return await resp.text();
   } catch (error) {
     if (options.fallbackHttps === false) throw error;
     console.warn(`[fetchText fallback https] ${url}: ${error?.message || error}`);
-    return getTextWithLenientHttps(url, init.headers);
+    try {
+      return await getTextWithLenientHttps(url, init.headers);
+    } catch (httpsError) {
+      if (
+        String(httpsError?.message || httpsError).includes(' 403 ') &&
+        init.headers?.['User-Agent'] !== 'Mozilla/5.0'
+      ) {
+        console.warn(`[fetchText retry simple UA] ${url}: HTTPS 403`);
+        return fetchText(url, {
+          ...options,
+          headers: { ...(options.headers || {}), 'User-Agent': 'Mozilla/5.0' },
+        });
+      }
+      throw httpsError;
+    }
   }
 }
 
@@ -593,9 +630,14 @@ async function crawlUnicard() {
 
 async function crawlCtbcLinepay() {
   const existing = await readJsonFile('cards/builtin/ctbcLinepay/data.json');
+  const fetchOpts = { retries: 4, timeoutMs: 45000 };
   try {
-    const html = await fetchText(SOURCES.ctbcLinepay);
-    const out = parseCtbcLinepayHtml(html, SOURCES.ctbcLinepay);
+    const parsedPages = [];
+    for (const url of SOURCES.ctbcLinepayPages) {
+      const html = await fetchText(url, fetchOpts);
+      parsedPages.push(parseCtbcLinepayHtml(html, url));
+    }
+    const out = mergeCtbcLinepayParsed(parsedPages, SOURCES.ctbcLinepay);
     const errors = validateParsedOutput('ctbcLinepay', out);
     if (errors.length) throw new Error(`ctbc validation failed: ${errors.join('; ')}`);
     return out;
@@ -658,7 +700,7 @@ async function crawlEsunStarlux() {
 async function crawlCtbcCal() {
   const existing = await readJsonFile('cards/builtin/ctbcCal/data.json');
   try {
-    const html = await fetchText(SOURCES.ctbcCal);
+    const html = await fetchText(SOURCES.ctbcCal, { retries: 4, timeoutMs: 45000 });
     if (isCtbcBotChallengeHtml(html) || !looksLikeCtbcCalHtml(html)) {
       throw new Error('ctbc cal fetch blocked by bot challenge');
     }
