@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-12T09:35:10.487Z",
+  "updatedAt": "2027-01-01T01:28:36.393Z",
   "sourceUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html",
   "merchants": [
     {
-      "name": "板橋凱薩大飯店",
+      "name": "foodpanda",
       "keywords": [
-        "板橋凱薩大飯店"
+        "foodpanda"
       ],
       "offers": [
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/9/1~2026/12/31",
-          "offerText": "平日享7折、假日享75折",
-          "noticeText": "限以刷卡支付(行動支付不適用)",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "消費滿額折扣",
+          "noticeText": "折扣需輸入指定代碼",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": null,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_caesarpark"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_foodpanda"
         }
       ]
     },
@@ -30,32 +30,13 @@
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "LINE POINTS 5%",
-          "noticeText": "LINE Pay支付",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 5,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/abe1dd00-34be-4bb4-800a-68daff4207f5"
-        }
-      ]
-    },
-    {
-      "name": "foodpanda",
-      "keywords": [
-        "foodpanda"
-      ],
-      "offers": [
-        {
-          "categoryId": "food",
-          "categoryName": "脆饗食",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "於foodpanda app登入會員，並輸入指定代碼訂餐，可享下列優惠：\n \n \n \n 【指定新用戶首購】首購綁定中國信託LINE Pay卡消費輸入代碼【psctbclp26】享優惠二擇一(限10,000組)\n\n 優惠1：美食外送單筆消費滿99元享3折，最高可折抵200元\n\n 優惠2：生鮮雜貨單筆消費滿300元享3折，最高可折抵 250元\n \n \n 【每月優惠】單筆消費滿NT260元享現折20元優惠 (每月限量1,400組)\n \n \n 【早餐優惠】早餐時段(5:30-11:00am)，單筆消費滿NT200元享現折15元優惠 (每月限量800組)",
-          "noticeText": "折扣碼優惠均不包含服務費、小費、包材費及平台費(即單筆訂單商品金額不加服務費消費滿指定金額，始享優惠)",
-          "limitText": null,
-          "limitPeriod": "每筆",
-          "ratePercent": null,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_foodpanda"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_linepay-5"
         }
       ]
     },
@@ -68,11 +49,11 @@
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "Visa卡\n 需登錄，活動期間每季每戶最高回饋100點，每月限量登錄8,000名",
-          "limitText": "最高回饋100點",
-          "limitPeriod": "每季",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_ubereats"
         }
@@ -87,51 +68,13 @@
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "Visa卡\n 需登錄，活動期間每季每戶最高回饋100點，每月限量登錄8,000名",
-          "limitText": "最高回饋100點",
-          "limitPeriod": "每季",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_starbucks"
-        }
-      ]
-    },
-    {
-      "name": "壽司郎",
-      "keywords": [
-        "壽司郎"
-      ],
-      "offers": [
-        {
-          "categoryId": "food",
-          "categoryName": "脆饗食",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "JCB卡\n 需登錄，活動期間每季每戶最高回饋200點，每月限量登錄5,000名",
-          "limitText": "最高回饋200點",
-          "limitPeriod": "每季",
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_sushiro"
-        }
-      ]
-    },
-    {
-      "name": "客美多咖啡",
-      "keywords": [
-        "客美多咖啡"
-      ],
-      "offers": [
-        {
-          "categoryId": "food",
-          "categoryName": "脆饗食",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "JCB卡\n 需登錄，活動期間每季每戶最高回饋200點，每月限量登錄5,000名",
-          "limitText": "最高回饋200點",
-          "limitPeriod": "每季",
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_komedascoffee"
         }
       ]
     },
@@ -144,13 +87,70 @@
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "JCB卡\n 需登錄，活動期間每季每戶最高回饋200點，每月限量登錄5,000名",
-          "limitText": "最高回饋200點",
-          "limitPeriod": "每季",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_mosburger"
+        }
+      ]
+    },
+    {
+      "name": "快車肉乾",
+      "keywords": [
+        "快車肉乾"
+      ],
+      "offers": [
+        {
+          "categoryId": "food",
+          "categoryName": "脆饗食",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "6.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 6.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_Kuaiche"
+        }
+      ]
+    },
+    {
+      "name": "客美多咖啡",
+      "keywords": [
+        "客美多咖啡"
+      ],
+      "offers": [
+        {
+          "categoryId": "food",
+          "categoryName": "脆饗食",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_komedascoffee"
+        }
+      ]
+    },
+    {
+      "name": "壽司郎",
+      "keywords": [
+        "壽司郎"
+      ],
+      "offers": [
+        {
+          "categoryId": "food",
+          "categoryName": "脆饗食",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_sushiro"
         }
       ]
     },
@@ -163,203 +163,184 @@
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "JCB卡\n 需登錄，活動期間每季每戶最高回饋200點，每月限量登錄5,000名",
-          "limitText": "最高回饋200點",
-          "limitPeriod": "每季",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_kurasushi"
         }
       ]
     },
     {
-      "name": "Pizza Hut",
+      "name": "すき家SUKIYA",
       "keywords": [
-        "Pizza Hut"
+        "すき家SUKIYA"
       ],
       "offers": [
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "4%",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_sukiya"
+        }
+      ]
+    },
+    {
+      "name": "必勝客",
+      "keywords": [
+        "必勝客"
+      ],
+      "offers": [
+        {
+          "categoryId": "food",
+          "categoryName": "脆饗食",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "4 %",
           "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 4,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_shopback"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_1210_food_10"
         }
       ]
     },
     {
-      "name": "肯德基KFC",
+      "name": "肯德基",
       "keywords": [
-        "肯德基KFC"
+        "肯德基"
       ],
       "offers": [
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "4%",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "4 %",
           "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 4,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_shopback"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_food_12"
         }
       ]
     },
     {
-      "name": "早餐咖啡",
+      "name": "築地一番鮮",
       "keywords": [
-        "早餐咖啡"
+        "築地一番鮮"
       ],
       "offers": [
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "週週領10元優惠券",
-          "noticeText": "LINE Pay支付",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": null,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/ddcbb977-f788-4516-850a-d096276a0a63"
+          "ratePercent": 5.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_tsukiji"
         }
       ]
     },
     {
-      "name": "品牌餐廳",
+      "name": "愛上新鮮",
       "keywords": [
-        "品牌餐廳"
+        "愛上新鮮"
       ],
       "offers": [
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "週週領20元優惠券",
-          "noticeText": "LINE Pay支付",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "7.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": null,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/5fe245b4-3af4-4699-9476-e0e6b8389a00"
+          "ratePercent": 7.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_i3Fresh"
         }
       ]
     },
     {
-      "name": "LOPIA",
+      "name": "卜蜂食品",
       "keywords": [
-        "LOPIA"
+        "卜蜂食品"
       ],
       "offers": [
         {
           "categoryId": "food",
           "categoryName": "脆饗食",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "LINE POINTS 6%",
-          "noticeText": "LINE Pay支付",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 6,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/4d2df854-31ea-4240-8d7c-11d607d7f719"
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_cpffood"
         }
       ]
     },
     {
-      "name": "Coupang酷澎(台灣)",
+      "name": "無毒農",
       "keywords": [
-        "Coupang酷澎(台灣)"
+        "無毒農"
       ],
       "offers": [
         {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "活動① 火箭速配最高享9%\n 活動② LINE POINTS 5%(每月5號10:00開放登錄)",
-          "noticeText": "Visa卡",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 9,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_coupang"
-        }
-      ]
-    },
-    {
-      "name": "Popchill",
-      "keywords": [
-        "Popchill"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3.5%",
+          "categoryId": "food",
+          "categoryName": "脆饗食",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3.5 %",
           "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 3.5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_greenbox"
         }
       ]
     },
     {
-      "name": "Mercari",
+      "name": "老饕廚房",
       "keywords": [
-        "Mercari"
+        "老饕廚房"
       ],
       "offers": [
         {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3.5%",
+          "categoryId": "food",
+          "categoryName": "脆饗食",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "7 %",
           "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 3.5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
+          "ratePercent": 7,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_gourmet"
         }
       ]
     },
     {
-      "name": "三星商城",
+      "name": "鮮乳坊",
       "keywords": [
-        "三星商城"
+        "鮮乳坊"
       ],
       "offers": [
         {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/30~2026/12/31",
-          "offerText": "LINE POINTS 1,000點",
-          "noticeText": "LINE Pay 支付",
+          "categoryId": "food",
+          "categoryName": "脆饗食",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": null,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_samsung"
-        }
-      ]
-    },
-    {
-      "name": "LG官方線上商城",
-      "keywords": [
-        "LG官方線上商城"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/9/1~2026/12/31",
-          "offerText": "LINE POINTS 500點",
-          "noticeText": "LINE Pay 支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": null,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_lgonline"
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_Bettermilk"
         }
       ]
     },
@@ -372,108 +353,127 @@
         {
           "categoryId": "shopping",
           "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "Visa卡\n 需登錄，活動期間每季每戶最高回饋100點，每月限量登錄8,000名",
-          "limitText": "最高回饋100點",
-          "limitPeriod": "每季",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopee"
         }
       ]
     },
     {
-      "name": "SKM Online",
+      "name": "Coupang 酷澎(台灣)",
       "keywords": [
-        "SKM Online"
+        "Coupang 酷澎(台灣)"
       ],
       "offers": [
         {
           "categoryId": "shopping",
           "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3.5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 3.5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_coupang"
         }
       ]
     },
     {
-      "name": "PChome 24h購物",
+      "name": "VACANZA",
       "keywords": [
-        "PChome 24h購物"
+        "VACANZA"
       ],
       "offers": [
         {
           "categoryId": "shopping",
           "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "period": "2027/1/1～2027/3/31",
+          "offerText": "最高8折 + 回饋4%",
+          "noticeText": "線上單筆滿額享現折 + 回饋",
           "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 3,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "yahoo!奇摩購物中心",
-      "keywords": [
-        "yahoo!奇摩購物中心"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "2.9%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 2.9,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "遠傳friDay購物",
-      "keywords": [
-        "遠傳friDay購物"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3.5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 3.5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "樂天市場",
-      "keywords": [
-        "樂天市場"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "4%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitPeriod": "每筆",
           "ratePercent": 4,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_vacanza"
+        }
+      ]
+    },
+    {
+      "name": "UNIQLO",
+      "keywords": [
+        "UNIQLO"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_uniqlo"
+        }
+      ]
+    },
+    {
+      "name": "GU",
+      "keywords": [
+        "GU"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_gu"
+        }
+      ]
+    },
+    {
+      "name": "ZARA",
+      "keywords": [
+        "ZARA"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_zara"
+        }
+      ]
+    },
+    {
+      "name": "Pinkoi",
+      "keywords": [
+        "Pinkoi"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "每週二及每月20號單筆滿額享回饋",
+          "limitText": null,
+          "limitPeriod": "每週",
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_pinkoi"
         }
       ]
     },
@@ -486,9 +486,9 @@
         {
           "categoryId": "shopping",
           "categoryName": "脆好購",
-          "period": "2026/7/13~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 5,
@@ -505,13 +505,13 @@
         {
           "categoryId": "shopping",
           "categoryName": "脆好購",
-          "period": "2026/12/1~2026/12/31",
-          "offerText": "最高10%",
-          "noticeText": "LINE Pay支付",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 10 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_damokampo"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_1210_shopping_13"
         }
       ]
     },
@@ -524,32 +524,146 @@
         {
           "categoryId": "shopping",
           "categoryName": "脆好購",
-          "period": "2026/12/1~2026/12/31",
-          "offerText": "最高5%",
-          "noticeText": "LINE Pay支付",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_hanfangyupin"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_1210_shopping_14"
         }
       ]
     },
     {
-      "name": "pinkoi",
+      "name": "PChome24h",
       "keywords": [
-        "pinkoi"
+        "PChome24h"
       ],
       "offers": [
         {
           "categoryId": "shopping",
           "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "每週二/每月20號最高5%",
-          "noticeText": "單筆滿NT2,000元享回饋\n 每人每月上限150點",
-          "limitText": "上限150點",
-          "limitPeriod": "每月",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 3,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopping_13"
+        }
+      ]
+    },
+    {
+      "name": "遠傳friday購物",
+      "keywords": [
+        "遠傳friday購物"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 3.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopping_16"
+        }
+      ]
+    },
+    {
+      "name": "FARFETCH",
+      "keywords": [
+        "FARFETCH"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 3,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_farfetch"
+        }
+      ]
+    },
+    {
+      "name": "SSENSE",
+      "keywords": [
+        "SSENSE"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_pinkoi"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_ssense"
+        }
+      ]
+    },
+    {
+      "name": "Mytheresa",
+      "keywords": [
+        "Mytheresa"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "4 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 4,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_mytheresa"
+        }
+      ]
+    },
+    {
+      "name": "金石堂",
+      "keywords": [
+        "金石堂"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_kingstone"
+        }
+      ]
+    },
+    {
+      "name": "CASETiFY",
+      "keywords": [
+        "CASETiFY"
+      ],
+      "offers": [
+        {
+          "categoryId": "shopping",
+          "categoryName": "脆好購",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 3,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_casetify"
         }
       ]
     },
@@ -562,203 +676,13 @@
         {
           "categoryId": "shopping",
           "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3.8%",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3.8 %",
           "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 3.8,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "UNIQLO",
-      "keywords": [
-        "UNIQLO"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "JCB卡\n 需登錄，活動期間每季每戶最高回饋200點，每月限量登錄5,000名",
-          "limitText": "最高回饋200點",
-          "limitPeriod": "每季",
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_uniqlo"
-        }
-      ]
-    },
-    {
-      "name": "GU",
-      "keywords": [
-        "GU"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "JCB卡\n 需登錄，活動期間每季每戶最高回饋200點，每月限量登錄5,000名",
-          "limitText": "最高回饋200點",
-          "limitPeriod": "每季",
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_gu"
-        }
-      ]
-    },
-    {
-      "name": "iHerb",
-      "keywords": [
-        "iHerb"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "4%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 4,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "Myprotein",
-      "keywords": [
-        "Myprotein"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "6.5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 6.5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "生活市集",
-      "keywords": [
-        "生活市集"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3.5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 3.5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "博客來",
-      "keywords": [
-        "博客來"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 3,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "ETMall 東森購物官網",
-      "keywords": [
-        "ETMall 東森購物官網"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 3,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "環球 Online (Global Mall)",
-      "keywords": [
-        "環球 Online (Global Mall)"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "4%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 4,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "風格選品",
-      "keywords": [
-        "風格選品"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "週週領80元優惠券",
-          "noticeText": "LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": null,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/6a7b8614-65f9-4eb5-b2b7-fbd316095a4d"
-        }
-      ]
-    },
-    {
-      "name": "購好券精選商店",
-      "keywords": [
-        "購好券精選商店"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "消費享50元優惠券",
-          "noticeText": "LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": null,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/6a266356-4082-41d7-9112-429e08150c86"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopping_15"
         }
       ]
     },
@@ -771,89 +695,13 @@
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/1～2026/12/31",
-          "offerText": "週五：屈臣氏寵i點3萬點(等同100元)\n 週日：享屈臣氏寵i點7倍，滿額再享LINE POINTS 7%",
-          "noticeText": "單筆滿NT888元享回饋",
+          "period": "2027/1/1～2027/6/30",
+          "offerText": "最高 7 %",
+          "noticeText": "單筆滿額，週五、週日都享回饋",
           "limitText": null,
           "limitPeriod": "每筆",
           "ratePercent": 7,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_watsons"
-        }
-      ]
-    },
-    {
-      "name": "VACANZA",
-      "keywords": [
-        "VACANZA"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/10/1～2026/12/31",
-          "offerText": "最高81折+LINE POINTS 6%",
-          "noticeText": "每人每月上限300點",
-          "limitText": "上限300點",
-          "limitPeriod": "每月",
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_vacanza"
-        }
-      ]
-    },
-    {
-      "name": "CLARINS",
-      "keywords": [
-        "CLARINS"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/12/16～2026/12/31",
-          "offerText": "最高6%",
-          "noticeText": "LINE Pay支付\n 單筆最高300點",
-          "limitText": "最高300點",
-          "limitPeriod": "每筆",
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_clarins"
-        }
-      ]
-    },
-    {
-      "name": "Sisley",
-      "keywords": [
-        "Sisley"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/1/12～2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高1,000點",
-          "limitText": "最高1,000點",
-          "limitPeriod": "每筆",
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_sisley"
-        }
-      ]
-    },
-    {
-      "name": "DOKODEMO",
-      "keywords": [
-        "DOKODEMO"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3.5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 3.5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shopback"
         }
       ]
     },
@@ -866,30 +714,11 @@
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高200點",
-          "limitText": "最高200點",
-          "limitPeriod": "每筆",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_esteelauder"
-        }
-      ]
-    },
-    {
-      "name": "Jo Malone",
-      "keywords": [
-        "Jo Malone"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高150點",
-          "limitText": "最高150點",
-          "limitPeriod": "每筆",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_esteelauder"
         }
@@ -904,32 +733,32 @@
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高300點",
-          "limitText": "最高300點",
-          "limitPeriod": "每筆",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_esteelauder"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_1210_fashion_8"
         }
       ]
     },
     {
-      "name": "M‧A‧C",
+      "name": "MAC",
       "keywords": [
-        "M‧A‧C"
+        "MAC"
       ],
       "offers": [
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高150點",
-          "limitText": "最高150點",
-          "limitPeriod": "每筆",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_esteelauder"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_1210_fashion_9"
         }
       ]
     },
@@ -942,182 +771,49 @@
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高150點",
-          "limitText": "最高150點",
-          "limitPeriod": "每筆",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_esteelauder"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_1210_fashion_10"
         }
       ]
     },
     {
-      "name": "ORIGINS",
+      "name": "JO MALONE",
       "keywords": [
-        "ORIGINS"
+        "JO MALONE"
       ],
       "offers": [
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高150點",
-          "limitText": "最高150點",
-          "limitPeriod": "每筆",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_esteelauder"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_1210_fashion_7"
         }
       ]
     },
     {
-      "name": "CLINIQUE",
+      "name": "SABON",
       "keywords": [
-        "CLINIQUE"
+        "SABON"
       ],
       "offers": [
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高150點",
-          "limitText": "最高150點",
-          "limitPeriod": "每筆",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_esteelauder"
-        }
-      ]
-    },
-    {
-      "name": "資生堂國際櫃",
-      "keywords": [
-        "資生堂國際櫃"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高150點",
-          "limitText": "最高150點",
-          "limitPeriod": "每筆",
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shiseido"
-        }
-      ]
-    },
-    {
-      "name": "肌膚之鑰",
-      "keywords": [
-        "肌膚之鑰"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高400點",
-          "limitText": "最高400點",
-          "limitPeriod": "每筆",
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shiseido"
-        }
-      ]
-    },
-    {
-      "name": "IPSA",
-      "keywords": [
-        "IPSA"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高100點",
-          "limitText": "最高100點",
-          "limitPeriod": "每筆",
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shiseido"
-        }
-      ]
-    },
-    {
-      "name": "NARS",
-      "keywords": [
-        "NARS"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高100點",
-          "limitText": "最高100點",
-          "limitPeriod": "每筆",
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shiseido"
-        }
-      ]
-    },
-    {
-      "name": "watashi+",
-      "keywords": [
-        "watashi+"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高100點",
-          "limitText": "最高100點",
-          "limitPeriod": "每筆",
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shiseido"
-        }
-      ]
-    },
-    {
-      "name": "KAFEN",
-      "keywords": [
-        "KAFEN"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "8%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高200點",
-          "limitText": "最高200點",
-          "limitPeriod": "每筆",
-          "ratePercent": 8,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_kafen"
-        }
-      ]
-    },
-    {
-      "name": "Sabon",
-      "keywords": [
-        "Sabon"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高150點",
-          "limitText": "最高150點",
-          "limitPeriod": "每筆",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 6 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_sabon"
         }
@@ -1132,13 +828,51 @@
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/15~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高300點",
-          "limitText": "最高300點",
-          "limitPeriod": "每筆",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 6 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_hearth"
+        }
+      ]
+    },
+    {
+      "name": "日藥本舖",
+      "keywords": [
+        "日藥本舖"
+      ],
+      "offers": [
+        {
+          "categoryId": "fashion",
+          "categoryName": "脆時尚",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_jpmed"
+        }
+      ]
+    },
+    {
+      "name": "寶雅",
+      "keywords": [
+        "寶雅"
+      ],
+      "offers": [
+        {
+          "categoryId": "fashion",
+          "categoryName": "脆時尚",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_c5bd082070"
         }
       ]
     },
@@ -1151,11 +885,11 @@
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 每筆上限250點",
-          "limitText": "上限250點",
-          "limitPeriod": "每筆",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "6 %",
+          "noticeText": "限綁定卡片並使用LINE Pay 支付",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_sulwhasoo"
         }
@@ -1170,32 +904,32 @@
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付，限官方網站\n 每筆上限150點",
-          "limitText": "上限150點",
-          "limitPeriod": "每筆",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "6 %",
+          "noticeText": "限綁定卡片並使用LINE Pay 支付",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_laneige"
         }
       ]
     },
     {
-      "name": "MIRAE未來美",
+      "name": "iHerb",
       "keywords": [
-        "MIRAE未來美"
+        "iHerb"
       ],
       "offers": [
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "4 %",
           "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shopback"
+          "ratePercent": 4,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_fashion_13"
         }
       ]
     },
@@ -1208,13 +942,51 @@
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5 %",
           "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shopback"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_fashion_15"
+        }
+      ]
+    },
+    {
+      "name": "myprotein",
+      "keywords": [
+        "myprotein"
+      ],
+      "offers": [
+        {
+          "categoryId": "fashion",
+          "categoryName": "脆時尚",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "6.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 6.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_1210_shopping_20"
+        }
+      ]
+    },
+    {
+      "name": "豐傑生醫",
+      "keywords": [
+        "豐傑生醫"
+      ],
+      "offers": [
+        {
+          "categoryId": "fashion",
+          "categoryName": "脆時尚",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "7 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 7,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_fonjie"
         }
       ]
     },
@@ -1227,260 +999,13 @@
         {
           "categoryId": "fashion",
           "categoryName": "脆時尚",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "8%",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "8 %",
           "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 8,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "寶雅",
-      "keywords": [
-        "寶雅"
-      ],
-      "offers": [
-        {
-          "categoryId": "fashion",
-          "categoryName": "脆時尚",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "3%",
-          "noticeText": "LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 3,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/6bed4951-cd76-46f4-b107-94f111e68c2e"
-        }
-      ]
-    },
-    {
-      "name": "魚中魚",
-      "keywords": [
-        "魚中魚"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "4%",
-          "noticeText": "單筆滿NT1,500元享回饋\n 每人每月上限150點",
-          "limitText": "上限150點",
-          "limitPeriod": "每月",
-          "ratePercent": 4,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_petsmall"
-        }
-      ]
-    },
-    {
-      "name": "好狗命",
-      "keywords": [
-        "好狗命"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "單筆滿NT1,800元享回饋\n 每人每月上限180點",
-          "limitText": "上限180點",
-          "limitPeriod": "每月",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_gooddoglife"
-        }
-      ]
-    },
-    {
-      "name": "好狗運",
-      "keywords": [
-        "好狗運"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "週一～週五享LINE POINTS30點",
-          "noticeText": "單筆滿NT1,300元享回饋\n 每人每月限回饋一次",
-          "limitText": null,
-          "limitPeriod": "每月",
-          "ratePercent": null,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_gdd888"
-        }
-      ]
-    },
-    {
-      "name": "撥撥貓砂",
-      "keywords": [
-        "撥撥貓砂"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/4/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "每人每月上限300點",
-          "limitText": "上限300點",
-          "limitPeriod": "每月",
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_popocat"
-        }
-      ]
-    },
-    {
-      "name": "寵物公園",
-      "keywords": [
-        "寵物公園"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/6/1~2026/12/31",
-          "offerText": "最高8%",
-          "noticeText": "LINE Pay支付\n 每人每帳號最高140點",
-          "limitText": "最高140點",
-          "limitPeriod": null,
-          "ratePercent": 8,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_petpark"
-        }
-      ]
-    },
-    {
-      "name": "毛孩時代",
-      "keywords": [
-        "毛孩時代"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/6/1~2026/12/31",
-          "offerText": "最高8%",
-          "noticeText": "LINE Pay支付\n 單筆最高360點",
-          "limitText": "最高360點",
-          "limitPeriod": "每筆",
-          "ratePercent": 8,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_petstimes"
-        }
-      ]
-    },
-    {
-      "name": "超凝小姐",
-      "keywords": [
-        "超凝小姐"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付\n 單筆最高30點",
-          "limitText": "最高30點",
-          "limitPeriod": "每筆",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_ladynpet"
-        }
-      ]
-    },
-    {
-      "name": "汪喵星球",
-      "keywords": [
-        "汪喵星球"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付\n 單筆最高40點",
-          "limitText": "最高40點",
-          "limitPeriod": "每筆",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_dogcatstar"
-        }
-      ]
-    },
-    {
-      "name": "怪獸部落",
-      "keywords": [
-        "怪獸部落"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付\n 單筆最高30點",
-          "limitText": "最高30點",
-          "limitPeriod": "每筆",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_litomon"
-        }
-      ]
-    },
-    {
-      "name": "HeroMama",
-      "keywords": [
-        "HeroMama"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "LINE Pay支付\n 單筆最高30點",
-          "limitText": "最高30點",
-          "limitPeriod": "每筆",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_heromamapet"
-        }
-      ]
-    },
-    {
-      "name": "毛好多",
-      "keywords": [
-        "毛好多"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "寵物生活",
-      "keywords": [
-        "寵物生活"
-      ],
-      "offers": [
-        {
-          "categoryId": "pet",
-          "categoryName": "脆萌寵",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "週週領80元優惠券",
-          "noticeText": "LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": null,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/fc046dcd-d679-4b2f-930c-0a8e227d8f20"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_shopping_19"
         }
       ]
     },
@@ -1493,203 +1018,13 @@
         {
           "categoryId": "life",
           "categoryName": "脆慢活",
-          "period": "2026/9/1~2026/12/31",
-          "offerText": "最高6%\n \n \n 含LINE POINTS最高130點+大樹金鑽券$50",
-          "noticeText": "Visa卡",
-          "limitText": "最高130點",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "最高 10.5 %",
+          "noticeText": "每月第一週(1-7日)補貨享回饋",
+          "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 6,
+          "ratePercent": 10.5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_greattree"
-        }
-      ]
-    },
-    {
-      "name": "杏一藥局",
-      "keywords": [
-        "杏一藥局"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/12/1~2026/12/31",
-          "offerText": "最高10%",
-          "noticeText": "每戶上限400點",
-          "limitText": "上限400點",
-          "limitPeriod": null,
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_medfirst"
-        }
-      ]
-    },
-    {
-      "name": "CASETiFY",
-      "keywords": [
-        "CASETiFY"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "4%",
-          "noticeText": "限官方網站/APP\n 每人每月上限200點",
-          "limitText": "上限200點",
-          "limitPeriod": "每月",
-          "ratePercent": 4,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_casetify"
-        }
-      ]
-    },
-    {
-      "name": "CHARLES & KEITH",
-      "keywords": [
-        "CHARLES & KEITH"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/11/30~2026/12/31",
-          "offerText": "最高8%",
-          "noticeText": "LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 8,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_charleskeith"
-        }
-      ]
-    },
-    {
-      "name": "PEDRO",
-      "keywords": [
-        "PEDRO"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/11/30~2026/12/31",
-          "offerText": "最高10%",
-          "noticeText": "LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_pedro"
-        }
-      ]
-    },
-    {
-      "name": "購精彩",
-      "keywords": [
-        "購精彩"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/5/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "每人每月回饋上限400點",
-          "limitText": "上限400點",
-          "limitPeriod": "每月",
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_goamazing"
-        }
-      ]
-    },
-    {
-      "name": "Xiaomi",
-      "keywords": [
-        "Xiaomi"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "3%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 3,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "Emma Sleep",
-      "keywords": [
-        "Emma Sleep"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5.5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 5.5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "KKBOX",
-      "keywords": [
-        "KKBOX"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/1/2~2026/12/31",
-          "offerText": "限訂閱「中信LINE Pay卡友優惠」方案最高享432元回饋\n \n \n 訂購立即享8折優惠，立享360元回饋\n 結帳再享最高LINE POINTS 5%回饋(約當72元)",
-          "noticeText": "每個 KKBOX 帳號只能享有此優惠一次",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_kkbox"
-        }
-      ]
-    },
-    {
-      "name": "Netflix",
-      "keywords": [
-        "Netflix"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "Visa卡\n 需登錄，活動期間每季每戶最高回饋100點，每月限量登錄8,000名",
-          "limitText": "最高回饋100點",
-          "limitPeriod": "每季",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_netflix"
-        }
-      ]
-    },
-    {
-      "name": "Under Armour",
-      "keywords": [
-        "Under Armour"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "7%",
-          "noticeText": "LINE Pay支付，限官方網站\n 單筆最高200點",
-          "limitText": "最高200點",
-          "limitPeriod": "每筆",
-          "ratePercent": 7,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_underarmour"
         }
       ]
     },
@@ -1702,30 +1037,30 @@
         {
           "categoryId": "life",
           "categoryName": "脆慢活",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "2%",
-          "noticeText": "限全臺指定門市/官網\n 單筆滿NT12,000元享回饋 每人每月上限1,000點",
-          "limitText": "上限1,000點",
-          "limitPeriod": "每月",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "最高 2 %",
+          "noticeText": "全臺指定門市/官網\n單筆滿額享回饋",
+          "limitText": null,
+          "limitPeriod": "每筆",
           "ratePercent": 2,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_studioa"
         }
       ]
     },
     {
-      "name": "dyson",
+      "name": "Dyson",
       "keywords": [
-        "dyson"
+        "Dyson"
       ],
       "offers": [
         {
           "categoryId": "life",
           "categoryName": "脆慢活",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "官方線上商城\n 單筆滿NT10,000元享回饋\n 每人每月上限700點",
-          "limitText": "上限700點",
-          "limitPeriod": "每月",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "最高 6 %",
+          "noticeText": "官方線上商城購買指定新品享回饋",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_dyson"
         }
@@ -1740,62 +1075,13 @@
         {
           "categoryId": "life",
           "categoryName": "脆慢活",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "每週四最高5%",
-          "noticeText": "單筆滿NT399元享回饋\n 每人每月上限40點",
-          "limitText": "上限40點",
-          "limitPeriod": "每月",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "每週四單筆滿額享回饋",
+          "limitText": null,
+          "limitPeriod": "每週",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_showba"
-        }
-      ]
-    },
-    {
-      "name": "萬家福/樂家康",
-      "keywords": [
-        "萬家福/樂家康"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "Visa卡\n 需登錄，活動期間每季每戶最高回饋100點，每月限量登錄8,000名",
-          "limitText": "最高回饋100點",
-          "limitPeriod": "每季",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_uniprosperity"
-        },
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "最高8%",
-          "noticeText": "LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 8,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/7df2c5f5-94c9-4bc0-904e-0268b6c23d7e"
-        }
-      ]
-    },
-    {
-      "name": "DON DON DONKI \n唐吉訶德",
-      "keywords": [
-        "DON DON DONKI \n唐吉訶德"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "JCB卡\n 需登錄，活動期間每季每戶最高回饋200點，每月限量登錄5,000名",
-          "limitText": "最高回饋200點",
-          "limitPeriod": "每季",
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_dondondonki"
         }
       ]
     },
@@ -1808,24 +1094,13 @@
         {
           "categoryId": "life",
           "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "Visa卡\n 需登錄，活動期間每季每戶最高回饋100點，每月限量登錄8,000名",
-          "limitText": "最高回饋100點",
-          "limitPeriod": "每季",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_ikea"
-        },
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "最高4%",
-          "noticeText": "LINE Pay支付",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 4,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/34fa3c21-31f5-4966-bbea-a4236d7a0690"
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_ikea"
         }
       ]
     },
@@ -1838,127 +1113,507 @@
         {
           "categoryId": "life",
           "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "JCB卡\n 需登錄，活動期間每季每戶最高回饋200點，每月限量登錄5,000名",
-          "limitText": "最高回饋200點",
-          "limitPeriod": "每季",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_nitori"
         }
       ]
     },
     {
-      "name": "Nike",
+      "name": "唐吉訶德",
       "keywords": [
-        "Nike"
+        "唐吉訶德"
       ],
       "offers": [
         {
           "categoryId": "life",
           "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "7%",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_dondondonki"
+        }
+      ]
+    },
+    {
+      "name": "GoAmazing 購精彩",
+      "keywords": [
+        "GoAmazing 購精彩"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "最高 6 %",
+          "noticeText": "樂天Kobo閱讀器、全站享回饋",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 6,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_goamazing"
+        }
+      ]
+    },
+    {
+      "name": "FUNTE",
+      "keywords": [
+        "FUNTE"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "滿額贈桌上型抽屜螢幕架\n最高 4 %",
+          "noticeText": "",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 4,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_funte"
+        }
+      ]
+    },
+    {
+      "name": "Netflix",
+      "keywords": [
+        "Netflix"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_netflix"
+        }
+      ]
+    },
+    {
+      "name": "Xiaomi 小米",
+      "keywords": [
+        "Xiaomi 小米"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3 %",
           "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 3,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_1210_life_7"
+        }
+      ]
+    },
+    {
+      "name": "LG官方線上商城",
+      "keywords": [
+        "LG官方線上商城"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "6 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 6,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_lgonline"
+        }
+      ]
+    },
+    {
+      "name": "ASUS",
+      "keywords": [
+        "ASUS"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 3.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_asus"
+        }
+      ]
+    },
+    {
+      "name": "Lenovo",
+      "keywords": [
+        "Lenovo"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 3.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_lenovo"
+        }
+      ]
+    },
+    {
+      "name": "特力屋線上購物",
+      "keywords": [
+        "特力屋線上購物"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "4 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 4,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_trplus"
+        }
+      ]
+    },
+    {
+      "name": "Emma Sleep",
+      "keywords": [
+        "Emma Sleep"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_life_12"
+        }
+      ]
+    },
+    {
+      "name": "HOLA 和樂家居",
+      "keywords": [
+        "HOLA 和樂家居"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "3.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 3.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_hola"
+        }
+      ]
+    },
+    {
+      "name": "NordVPN",
+      "keywords": [
+        "NordVPN"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "22 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 22,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_nordvpn"
+        }
+      ]
+    },
+    {
+      "name": "Disney+",
+      "keywords": [
+        "Disney+"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "NT 350 元優惠價",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": null,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_disney"
+        }
+      ]
+    },
+    {
+      "name": "古北町",
+      "keywords": [
+        "古北町"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5.5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5.5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_kobekita"
+        }
+      ]
+    },
+    {
+      "name": "媽咪愛",
+      "keywords": [
+        "媽咪愛"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "4 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 4,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_mamilove"
+        }
+      ]
+    },
+    {
+      "name": "優米生活",
+      "keywords": [
+        "優米生活"
+      ],
+      "offers": [
+        {
+          "categoryId": "life",
+          "categoryName": "脆慢活",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "9 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 9,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_youmi"
+        }
+      ]
+    },
+    {
+      "name": "FunNow新戶",
+      "keywords": [
+        "FunNow新戶"
+      ],
+      "offers": [
+        {
+          "categoryId": "transport",
+          "categoryName": "任我行",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "最高 7 % 、新戶最高 20 %",
+          "noticeText": "需輸入專屬優惠代碼",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 20,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_funnow"
+        }
+      ]
+    },
+    {
+      "name": "格上租車",
+      "keywords": [
+        "格上租車"
+      ],
+      "offers": [
+        {
+          "categoryId": "transport",
+          "categoryName": "任我行",
+          "period": "2027/1/1~2027/2/28",
+          "offerText": "最高折抵\nNT 480 元 + 回饋 6 %",
+          "noticeText": "",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 6,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_carplus"
+        }
+      ]
+    },
+    {
+      "name": "KKBOX",
+      "keywords": [
+        "KKBOX"
+      ],
+      "offers": [
+        {
+          "categoryId": "transport",
+          "categoryName": "任我行",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "最高省 432 元",
+          "noticeText": "限訂閱「中信LINE Pay卡友優惠」方案",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": null,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_kkbox"
+        }
+      ]
+    },
+    {
+      "name": "USPACE停車",
+      "keywords": [
+        "USPACE停車"
+      ],
+      "offers": [
+        {
+          "categoryId": "transport",
+          "categoryName": "任我行",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "最高 7 %",
+          "noticeText": "",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 7,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_shopback"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_uspacepark"
         }
       ]
     },
     {
-      "name": "Adidas",
+      "name": "錢櫃",
       "keywords": [
-        "Adidas"
+        "錢櫃"
       ],
       "offers": [
         {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "categoryId": "transport",
+          "categoryName": "任我行",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "100 點",
+          "noticeText": "每週五滿額享回饋",
           "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "摩曼頓",
-      "keywords": [
-        "摩曼頓"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "ISPO",
-      "keywords": [
-        "ISPO"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "人氣Outlet",
-      "keywords": [
-        "人氣Outlet"
-      ],
-      "offers": [
-        {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/10/3~2026/12/27",
-          "offerText": "週週領120元優惠券",
-          "noticeText": "LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitPeriod": "每週",
           "ratePercent": null,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/4d3707eb-d19e-462f-9105-08a4aa78b023"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_partyworld"
         }
       ]
     },
     {
-      "name": "百貨購物",
+      "name": "台灣代駕",
       "keywords": [
-        "百貨購物"
+        "台灣代駕"
       ],
       "offers": [
         {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/10/3~2026/12/27",
-          "offerText": "週週領100元優惠券",
-          "noticeText": "LINE Pay支付",
+          "categoryId": "transport",
+          "categoryName": "任我行",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "最高折抵\nNT 800 元 + 回饋 8 %",
+          "noticeText": "",
           "limitText": null,
           "limitPeriod": null,
+          "ratePercent": 8,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_twdd"
+        }
+      ]
+    },
+    {
+      "name": "USPACE洗車",
+      "keywords": [
+        "USPACE洗車"
+      ],
+      "offers": [
+        {
+          "categoryId": "transport",
+          "categoryName": "任我行",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "最高 7 %",
+          "noticeText": "",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 7,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_uspacewash"
+        }
+      ]
+    },
+    {
+      "name": "UGO",
+      "keywords": [
+        "UGO"
+      ],
+      "offers": [
+        {
+          "categoryId": "transport",
+          "categoryName": "任我行",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "最高享 7 %",
+          "noticeText": "",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 7,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_ugo"
+        }
+      ]
+    },
+    {
+      "name": "完美行滑雪",
+      "keywords": [
+        "完美行滑雪"
+      ],
+      "offers": [
+        {
+          "categoryId": "sport",
+          "categoryName": "動起來",
+          "period": "2026/12/31 23:00-2027/1/31 22:59",
+          "offerText": "滿額最高現折\n800 日圓 + 5 %",
+          "noticeText": "限LINE Pay信用卡",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_wamazing-ski"
+        }
+      ]
+    },
+    {
+      "name": "大魯閣棒壘球打擊場",
+      "keywords": [
+        "大魯閣棒壘球打擊場"
+      ],
+      "offers": [
+        {
+          "categoryId": "sport",
+          "categoryName": "動起來",
+          "period": "2027/1/1~2027/3/31",
+          "offerText": "國球日滿額贈 3 枚代幣",
+          "noticeText": "每週四滿額享優惠",
+          "limitText": null,
+          "limitPeriod": "每週",
           "ratePercent": null,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/2536e36a-d48a-4304-befe-0fc4146c6139"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_taroko"
         }
       ]
     },
@@ -1969,53 +1624,319 @@
       ],
       "offers": [
         {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "6%",
-          "noticeText": "LINE Pay支付",
+          "categoryId": "sport",
+          "categoryName": "動起來",
+          "period": "",
+          "offerText": "最高 6 %",
+          "noticeText": "",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 6,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/b252a7db-1183-4833-bc9f-f093b2ea95ab"
+          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/4cbebea9-a878-4e6a-baa7-d54e28667d0f"
         }
       ]
     },
     {
-      "name": "休閒娛樂",
+      "name": "VERVE",
       "keywords": [
-        "休閒娛樂"
+        "VERVE"
       ],
       "offers": [
         {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "週週領50元優惠券",
-          "noticeText": "LINE Pay支付",
+          "categoryId": "sport",
+          "categoryName": "動起來",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "滿額 95 折 + 回饋 4 %",
+          "noticeText": "",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": null,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/7b1f71d8-2fab-46dc-85c2-4e7112ff8464"
+          "ratePercent": 4,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_verve"
         }
       ]
     },
     {
-      "name": "生活日用",
+      "name": "ISPO",
       "keywords": [
-        "生活日用"
+        "ISPO"
       ],
       "offers": [
         {
-          "categoryId": "life",
-          "categoryName": "脆慢活",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "週週領40元優惠券",
-          "noticeText": "LINE Pay支付",
+          "categoryId": "sport",
+          "categoryName": "動起來",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
           "limitText": null,
           "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_fitness_05"
+        }
+      ]
+    },
+    {
+      "name": "Under Armour",
+      "keywords": [
+        "Under Armour"
+      ],
+      "offers": [
+        {
+          "categoryId": "sport",
+          "categoryName": "動起來",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 7 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 7,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_underarmour"
+        }
+      ]
+    },
+    {
+      "name": "lululemon",
+      "keywords": [
+        "lululemon"
+      ],
+      "offers": [
+        {
+          "categoryId": "sport",
+          "categoryName": "動起來",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_lululemon"
+        }
+      ]
+    },
+    {
+      "name": "摩曼頓",
+      "keywords": [
+        "摩曼頓"
+      ],
+      "offers": [
+        {
+          "categoryId": "sport",
+          "categoryName": "動起來",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "5 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_1210_life_21"
+        }
+      ]
+    },
+    {
+      "name": "NIKE",
+      "keywords": [
+        "NIKE"
+      ],
+      "offers": [
+        {
+          "categoryId": "sport",
+          "categoryName": "動起來",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "7 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 7,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_fitness_03"
+        }
+      ]
+    },
+    {
+      "name": "汪喵星球",
+      "keywords": [
+        "汪喵星球"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_dogcatstar"
+        }
+      ]
+    },
+    {
+      "name": "撥撥貓砂",
+      "keywords": [
+        "撥撥貓砂"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "10 %",
+          "noticeText": "官方線上商城享回饋",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_popocat"
+        }
+      ]
+    },
+    {
+      "name": "魚中魚",
+      "keywords": [
+        "魚中魚"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "最高 4 %",
+          "noticeText": "單筆滿額享回饋",
+          "limitText": null,
+          "limitPeriod": "每筆",
+          "ratePercent": 4,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_petsmall"
+        }
+      ]
+    },
+    {
+      "name": "好狗命",
+      "keywords": [
+        "好狗命"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "5 %",
+          "noticeText": "單筆滿額享回饋",
+          "limitText": null,
+          "limitPeriod": "每筆",
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_gooddoglife"
+        }
+      ]
+    },
+    {
+      "name": "好狗運",
+      "keywords": [
+        "好狗運"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "30 點",
+          "noticeText": "週一～週五單筆滿額享回饋",
+          "limitText": null,
+          "limitPeriod": "每筆",
           "ratePercent": null,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/4dc5d697-48d0-4abc-8bb6-929525c228fd"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_gdd888"
+        }
+      ]
+    },
+    {
+      "name": "怪獸部落",
+      "keywords": [
+        "怪獸部落"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_litomon"
+        }
+      ]
+    },
+    {
+      "name": "HeroMama",
+      "keywords": [
+        "HeroMama"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_heromamapet"
+        }
+      ]
+    },
+    {
+      "name": "超凝小姐",
+      "keywords": [
+        "超凝小姐"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 5 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_ladynpet"
+        }
+      ]
+    },
+    {
+      "name": "毛孩時代",
+      "keywords": [
+        "毛孩時代"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/01/01~2027/12/31",
+          "offerText": "最高 8 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 8,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_petstimes"
+        }
+      ]
+    },
+    {
+      "name": "毛好多",
+      "keywords": [
+        "毛好多"
+      ],
+      "offers": [
+        {
+          "categoryId": "pet",
+          "categoryName": "脆萌寵",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "6 %",
+          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 6,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_1210_pet_11"
         }
       ]
     },
@@ -2028,146 +1949,32 @@
         {
           "categoryId": "travel",
           "categoryName": "脆自遊",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "優惠一: 請輸入代碼「CTBCLP16」享LINE\n POINTS\n 16%回饋，每筆回饋上限1,800點，每月限額400組。\n 優惠二: 免輸入代碼，享LINE POINTS 8%回饋。",
-          "noticeText": "限指定網頁且輸入優惠代碼，每月限名額",
-          "limitText": "上限1,800點",
-          "limitPeriod": "每筆",
-          "ratePercent": 16,
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "最高 18 %",
+          "noticeText": "限指定網頁且輸入優惠代碼",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 18,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_hotelscom"
         }
       ]
     },
     {
-      "name": "完美行滑雪",
+      "name": "不限國別國外實體店",
       "keywords": [
-        "完美行滑雪"
+        "不限國別國外實體店"
       ],
       "offers": [
         {
           "categoryId": "travel",
           "categoryName": "脆自遊",
-          "period": "2026/10/15~2026/12/31 22:59",
-          "offerText": "滿額最高享現折800日圓+LINE POINTS 5%",
-          "noticeText": "限信用卡",
+          "period": "2027/1/1~2027/3/31",
+          "offerText": "5 %",
+          "noticeText": "(每月2號、20號12:00各開放8,000名)",
           "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_wamazing"
-        }
-      ]
-    },
-    {
-      "name": "不限國別國外實體商店",
-      "keywords": [
-        "不限國別國外實體商店"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "5% 限信用卡且限量需登錄",
-          "noticeText": "含國外實體商店消費2.8%+加碼回饋2.2%，每歸戶上限450點",
-          "limitText": "上限450點",
           "limitPeriod": null,
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_overseas"
-        }
-      ]
-    },
-    {
-      "name": "USPACE停車",
-      "keywords": [
-        "USPACE停車"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "月領停車金+LINE POINTS 7%",
-          "noticeText": "每人每月上限200點",
-          "limitText": "上限200點",
-          "limitPeriod": "每月",
-          "ratePercent": 7,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_uspacepark"
-        }
-      ]
-    },
-    {
-      "name": "USPACE洗車",
-      "keywords": [
-        "USPACE洗車"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "LINE POINTS 7%",
-          "noticeText": "每人每月上限200點",
-          "limitText": "上限200點",
-          "limitPeriod": "每月",
-          "ratePercent": 7,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_uspacewash"
-        }
-      ]
-    },
-    {
-      "name": "UGO",
-      "keywords": [
-        "UGO"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "LINE POINTS 7%",
-          "noticeText": "每人每月上限200點",
-          "limitText": "上限200點",
-          "limitPeriod": "每月",
-          "ratePercent": 7,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_ugo"
-        }
-      ]
-    },
-    {
-      "name": "格上租車",
-      "keywords": [
-        "格上租車"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "最高折抵NT650元+LINE POINTS 8%",
-          "noticeText": "Visa卡\n 每人每月上限250點",
-          "limitText": "上限250點",
-          "limitPeriod": "每月",
-          "ratePercent": 8,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_carplus"
-        }
-      ]
-    },
-    {
-      "name": "台灣代駕",
-      "keywords": [
-        "台灣代駕"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/9/1~2026/12/31",
-          "offerText": "最高折抵NT800元+LINE POINTS 6%",
-          "noticeText": "每人限50點/月",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 6,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_twdd"
         }
       ]
     },
@@ -2180,51 +1987,13 @@
         {
           "categoryId": "travel",
           "categoryName": "脆自遊",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "最高25%",
-          "noticeText": "LINE Pay支付",
+          "period": "2027/01/01~2027/03/31",
+          "offerText": "最高 25 %",
+          "noticeText": "限綁定卡片並使用LINE Pay支付",
           "limitText": null,
           "limitPeriod": null,
           "ratePercent": 25,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/d51d21d6-a185-4b3e-90b5-c22310f98f33"
-        }
-      ]
-    },
-    {
-      "name": "KKday",
-      "keywords": [
-        "KKday"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "最高10%",
-          "noticeText": "限指定網頁且輸入優惠代碼",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_kkday"
-        }
-      ]
-    },
-    {
-      "name": "Agoda",
-      "keywords": [
-        "Agoda"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "最高12%",
-          "noticeText": "透過專屬網站使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 12,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/c0dbe0e1-708c-4e2c-a302-2ae8487ef5fe"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_linepay-25"
         }
       ]
     },
@@ -2237,51 +2006,43 @@
         {
           "categoryId": "travel",
           "categoryName": "脆自遊",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "Visa卡\n 需登錄，活動期間每季每戶最高回饋100點，每月限量登錄8,000名",
-          "limitText": "最高回饋100點",
-          "limitPeriod": "每季",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_tripcom"
-        }
-      ]
-    },
-    {
-      "name": "Airbnb",
-      "keywords": [
-        "Airbnb"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "Visa卡\n 需登錄，活動期間每季每戶最高回饋100點，每月限量登錄8,000名",
-          "limitText": "最高回饋100點",
-          "limitPeriod": "每季",
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_airbnb"
-        }
-      ]
-    },
-    {
-      "name": "台灣虎航",
-      "keywords": [
-        "台灣虎航"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "JCB卡\n 需登錄，活動期間每季每戶最高回饋200點，每月限量登錄5,000名",
-          "limitText": "最高回饋200點",
-          "limitPeriod": "每季",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "機票最高 5 % +\n消費最高 10 %",
+          "noticeText": "限指定網頁且輸入優惠代碼",
+          "limitText": null,
+          "limitPeriod": null,
           "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_tigerairtw"
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_tripcom"
+        },
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_tripcom-visa"
+        }
+      ]
+    },
+    {
+      "name": "Klook",
+      "keywords": [
+        "Klook"
+      ],
+      "offers": [
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "日．台．港澳\n連假最高 20 %",
+          "noticeText": "指定日指定類別且輸入代碼",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 20,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_klook"
         }
       ]
     },
@@ -2294,51 +2055,203 @@
         {
           "categoryId": "travel",
           "categoryName": "脆自遊",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "最高享3%",
-          "noticeText": "",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "機加酒最高現折\nNT 1,200 元",
+          "noticeText": "限每月5-10日會員日於官網、\nAPP訂購限定商品",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 3,
+          "ratePercent": null,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_eztravel"
         }
       ]
     },
     {
-      "name": "Saily eSim",
+      "name": "完美行購物",
       "keywords": [
-        "Saily eSim"
+        "完美行購物"
       ],
       "offers": [
         {
           "categoryId": "travel",
           "categoryName": "脆自遊",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "7%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "period": "2027/2/1 -2027/4/29 22:59",
+          "offerText": "滿額最高 25 % OFF + \n 8 %",
+          "noticeText": "限LINE Pay信用卡",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 7,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_shopback"
+          "ratePercent": 25,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_Wamazing"
         }
       ]
     },
     {
-      "name": "東南旅遊",
+      "name": "GOYOKIKIYA COMPASS",
       "keywords": [
-        "東南旅遊"
+        "GOYOKIKIYA COMPASS"
       ],
       "offers": [
         {
           "categoryId": "travel",
           "categoryName": "脆自遊",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "4.5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
+          "period": "2027/1/1~2027/6/30",
+          "offerText": "日本代購滿額\n6 % OFF + 6 % 加碼",
+          "noticeText": "2027/1輸入代碼TLPCTBCAXQ",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 4.5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_shopback"
+          "ratePercent": 6,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_goyokikiya"
+        }
+      ]
+    },
+    {
+      "name": "雄獅旅遊",
+      "keywords": [
+        "雄獅旅遊"
+      ],
+      "offers": [
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_liontravel"
+        }
+      ]
+    },
+    {
+      "name": "韓國 GS25",
+      "keywords": [
+        "韓國 GS25"
+      ],
+      "offers": [
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "",
+          "offerText": "最高 30 %",
+          "noticeText": "",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 30,
+          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/83dd5098-be37-406d-97b0-1016cbb6d845"
+        }
+      ]
+    },
+    {
+      "name": "韓國 STARBUCKS",
+      "keywords": [
+        "韓國 STARBUCKS"
+      ],
+      "offers": [
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "",
+          "offerText": "最高 30 %",
+          "noticeText": "",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 30,
+          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/d864c805-feec-4ffb-a565-320176e01595"
+        }
+      ]
+    },
+    {
+      "name": "韓國新世界百貨",
+      "keywords": [
+        "韓國新世界百貨"
+      ],
+      "offers": [
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "2027/01/01~2027/03/31",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_shinsegae"
+        }
+      ]
+    },
+    {
+      "name": "kkday",
+      "keywords": [
+        "kkday"
+      ],
+      "offers": [
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "團體旅遊最高 15 %",
+          "noticeText": "限指定網頁且輸入優惠代碼",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 15,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_kkday"
+        }
+      ]
+    },
+    {
+      "name": "台灣虎航",
+      "keywords": [
+        "台灣虎航"
+      ],
+      "offers": [
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 10 %",
+          "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_tigerairtw"
+        }
+      ]
+    },
+    {
+      "name": "Airbnb",
+      "keywords": [
+        "Airbnb"
+      ],
+      "offers": [
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "2027/01/01~2027/06/30",
+          "offerText": "最高 5 %",
+          "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 5,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_airbnb"
+        }
+      ]
+    },
+    {
+      "name": "酷遊卡eSIM",
+      "keywords": [
+        "酷遊卡eSIM"
+      ],
+      "offers": [
+        {
+          "categoryId": "travel",
+          "categoryName": "脆自遊",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "最高 20 %",
+          "noticeText": "",
+          "limitText": null,
+          "limitPeriod": null,
+          "ratePercent": 20,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_aircool"
         }
       ]
     },
@@ -2351,8 +2264,8 @@
         {
           "categoryId": "travel",
           "categoryName": "脆自遊",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "5%",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "5 %",
           "noticeText": "限自助加油",
           "limitText": null,
           "limitPeriod": null,
@@ -2370,108 +2283,13 @@
         {
           "categoryId": "travel",
           "categoryName": "脆自遊",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "單筆滿NT100元享回饋，每人每月上限500點",
-          "limitText": "上限500點",
-          "limitPeriod": "每月",
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_npcPowerExpress"
-        }
-      ]
-    },
-    {
-      "name": "Klook",
-      "keywords": [
-        "Klook"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "優惠一：最高10%\n 優惠二：國定假日台．港．澳最高享 20%",
-          "noticeText": "限指定網頁且輸入優惠代碼，每月限名額\n \n \n 國定假日優惠限Visa卡",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 20,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_klook"
-        }
-      ]
-    },
-    {
-      "name": "FunNow",
-      "keywords": [
-        "FunNow"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "10%",
-          "noticeText": "限指定網頁且輸入優惠代碼",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 10,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_funnow"
-        }
-      ]
-    },
-    {
-      "name": "Expedia",
-      "keywords": [
-        "Expedia"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/1/1~2026/12/31",
-          "offerText": "8%",
-          "noticeText": "限指定網頁",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 8,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_expedia"
-        }
-      ]
-    },
-    {
-      "name": "gogoout",
-      "keywords": [
-        "gogoout"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/7/1~2026/12/31",
-          "offerText": "5%",
-          "noticeText": "限信用卡且透過SHOPBACK專區",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_shopback"
-        }
-      ]
-    },
-    {
-      "name": "找體驗",
-      "keywords": [
-        "找體驗"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "2026/10/1~2026/12/31",
-          "offerText": "最高18%",
-          "noticeText": "LINE Pay支付\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n 國際組織尊享禮遇\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n Visa無限卡/商務御璽卡/御璽卡\n \n 機場接送475元起\n 精選米其林餐廳75折起\n 健身房預約199元起\n 海外行李托運優惠\n \n \n 更多優惠\n \n \n \n \n \n \n \n \n \n \n \n \n \n JCB晶緻卡/極緻卡\n \n 免費機場接送\n 星巴克咖啡指定飲品半價\n 免費機場貴賓室\n 食在日系餐廳現折50元\n \n \n 更多優惠\n \n \n \n \n \n \n 本活動優惠由(Visa/JCB)信用卡國際組織提供，中國信託僅代為轉知相關優惠訊息，持卡人對於相關活動內容如有任何疑問，請洽相關信用卡國際組織\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n 謹慎理財 信用至上\n \n \n \n 信用卡循環年利率：本行ARMs指數＋加碼利率(5.97%~13.47%)；上限為15%，預借現金手續費為每筆預借金額X3.5%+150元，循環利率基準日為104年9月1日，其他費用請上\n www.ctbcbank.com查詢\n \n \n \n \n \n\n \n \n 開啟中國信託線上智能客服視窗\n \n \n\n \n \n \n \n \n \n \n \n \n \n 脆饗食\n \n \n \n \n \n \n \n \n \n \n 脆好購\n \n \n \n \n \n \n \n \n \n \n 脆時尚\n \n \n \n \n \n \n \n \n \n \n 脆萌寵\n \n \n \n \n \n \n \n \n \n \n 脆慢活\n \n \n \n \n \n \n \n \n \n \n 脆自遊\n \n \n \n\n \n \n \n \n\n \n \n \n \n \n \n \n \n \n \n \n \n var bigdata_infos = {\n prodname: '更多優惠',\n prodid: 'cc_offer_others',\n prodcateid: 'CCO',\n };\n \n \n \n \n \n \n try{\n var target_url = window.parent.location.search;\n var target_a = document.querySelectorAll('a');\n var ct_utmObj = {};\n var ct_utm = ['utm_source' , 'utm_medium' , 'utm_campaign' , 'utm_content' , 'ctsource' , 'ctchannel' , 'ctid' , 'Unit' , 'Seed' , 'Chnl'];\n if( target_url.split('?').length > 1 ){\n var target_url_querystring = target_url.split('?')[1];\n for(var i=0; i 1 ){\n var href_url = attr_href.split('?')[0];\n var href_querystring = attr_href.split('?')[1];\n var urlParam = new URLSearchParams( href_querystring );\n for(var key in ct_utmObj) {\n var value = ct_utmObj[key];\n urlParam.set(key , value);\n }\n urlParam.forEach(function ( value , key ) {\n if(key == ''){\n new_params.push( value );\n }else if(value == ''){\n new_params.push( key );\n }else{\n new_params.push( key + '=' + value );\n }\n });\n target_a[i].setAttribute('href' , encodeURI( href_url + '?' + new_params.join('&') ) );\n }else{\n var href_url = attr_href.split('?')[0];\n for(var key in ct_utmObj) {\n var value = ct_utmObj[key];\n new_params.push( key + '=' + value );\n }\n if (new_params.length > 0){\n target_a[i].setAttribute('href' , encodeURI( href_url + '?' + new_params.join('&') ) );\n }\n }\n }\n }\n }\n }\n catch(e){\n console.log(e);\n }",
+          "period": "2027/1/1~2027/12/31",
+          "offerText": "10 %",
+          "noticeText": "單筆滿額享回饋",
           "limitText": null,
           "limitPeriod": "每筆",
-          "ratePercent": 18,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/e1f669bf-4f6b-42b1-87f9-1e3c60dd38cc"
+          "ratePercent": 10,
+          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_npcPowerExpress"
         }
       ]
     }

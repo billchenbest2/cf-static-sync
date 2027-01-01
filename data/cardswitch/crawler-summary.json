@@ -1,14 +1,15 @@
 {
   "mode": "preview",
-  "outputRoot": "/home/runner/work/cf-static-sync/cf-static-sync/data/cardswitch",
+  "outputRoot": "D:\\Github\\CardSwitch\\cf-static-sync\\data\\cardswitch",
   "updated": [
-    "cards/builtin/cathay/data.json",
+    "cards/builtin/ctbcLinepay/data.json",
+    "cards/builtin/dbsAov/data.json",
     "data-versions.json"
   ],
   "unchanged": [
+    "cards/builtin/cathay/data.json",
     "cards/builtin/taishin/data.json",
     "cards/builtin/esun/data.json",
-    "cards/builtin/ctbcLinepay/data.json",
     "cards/builtin/hsbc/data.json",
     "cards/builtin/cathayAsiaMiles/data.json",
     "cards/builtin/esunStarlux/data.json",
@@ -18,11 +19,9 @@
     "miles_data/esun_miles_data.json",
     "miles_data/cathay_miles_data.json",
     "miles_data/openpoint_miles_data.json",
+    "miles_data/dbs_miles_data.json",
     "miles_data/hsbc_miles_data.json"
   ],
-  "skipped": [
-    "cards/builtin/dbsAov/data.json",
-    "miles_data/dbs_miles_data.json"
-  ],
-  "finishedAt": "2027-01-01T01:27:20.603Z"
+  "skipped": [],
+  "finishedAt": "2027-01-01T01:28:38.164Z"
 }
