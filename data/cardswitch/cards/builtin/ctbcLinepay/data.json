@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:28:36.393Z",
+  "updatedAt": "2027-01-02T02:30:00.000Z",
   "sourceUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html",
   "merchants": [
     {
@@ -52,8 +52,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_ubereats"
         }
@@ -71,8 +71,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_starbucks"
         }
@@ -90,8 +90,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_mosburger"
         }
@@ -128,8 +128,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_komedascoffee"
         }
@@ -147,8 +147,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_sushiro"
         }
@@ -166,8 +166,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_kurasushi"
         }
@@ -185,8 +185,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_food.html#lightbox_sukiya"
         }
@@ -356,8 +356,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopee"
         }
@@ -375,8 +375,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_coupang"
         }
@@ -394,8 +394,8 @@
           "period": "2027/1/1～2027/3/31",
           "offerText": "最高8折 + 回饋4%",
           "noticeText": "線上單筆滿額享現折 + 回饋",
-          "limitText": null,
-          "limitPeriod": "每筆",
+          "limitText": "上限200點",
+          "limitPeriod": "每月",
           "ratePercent": 4,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_vacanza"
         }
@@ -413,8 +413,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_uniqlo"
         }
@@ -432,8 +432,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_gu"
         }
@@ -451,8 +451,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_zara"
         }
@@ -470,8 +470,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "每週二及每月20號單筆滿額享回饋",
-          "limitText": null,
-          "limitPeriod": "每週",
+          "limitText": "上限150點",
+          "limitPeriod": "每月",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_pinkoi"
         }
@@ -489,8 +489,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "活動期間",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_dietician"
         }
@@ -508,29 +508,10 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 10 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "活動期間",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_1210_shopping_13"
-        }
-      ]
-    },
-    {
-      "name": "翰方御品",
-      "keywords": [
-        "翰方御品"
-      ],
-      "offers": [
-        {
-          "categoryId": "shopping",
-          "categoryName": "脆好購",
-          "period": "2027/01/01~2027/12/31",
-          "offerText": "最高 5 %",
-          "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 5,
-          "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_1210_shopping_14"
         }
       ]
     },
@@ -717,8 +698,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高200點",
+          "limitPeriod": "每筆",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_esteelauder"
         }
@@ -736,8 +717,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高300點",
+          "limitPeriod": "每筆",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_1210_fashion_8"
         }
@@ -755,8 +736,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高150點",
+          "limitPeriod": "每筆",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_1210_fashion_9"
         }
@@ -774,8 +755,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高150點",
+          "limitPeriod": "每筆",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_1210_fashion_10"
         }
@@ -793,8 +774,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高150點",
+          "limitPeriod": "每筆",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_1210_fashion_7"
         }
@@ -812,8 +793,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 6 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋150點",
+          "limitPeriod": "每筆",
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_sabon"
         }
@@ -831,8 +812,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 6 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋300點",
+          "limitPeriod": "每筆",
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_hearth"
         }
@@ -850,8 +831,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_jpmed"
         }
@@ -869,8 +850,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_c5bd082070"
         }
@@ -888,8 +869,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "6 %",
           "noticeText": "限綁定卡片並使用LINE Pay 支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限250點",
+          "limitPeriod": "每筆",
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_sulwhasoo"
         }
@@ -907,8 +888,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "6 %",
           "noticeText": "限綁定卡片並使用LINE Pay 支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限150點",
+          "limitPeriod": "每筆",
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html#lightbox_laneige"
         }
@@ -1040,8 +1021,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "最高 2 %",
           "noticeText": "全臺指定門市/官網\n單筆滿額享回饋",
-          "limitText": null,
-          "limitPeriod": "每筆",
+          "limitText": "上限1,000點",
+          "limitPeriod": "每月",
           "ratePercent": 2,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_studioa"
         }
@@ -1059,8 +1040,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "最高 6 %",
           "noticeText": "官方線上商城購買指定新品享回饋",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限700點",
+          "limitPeriod": "每月",
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_dyson"
         }
@@ -1078,8 +1059,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "每週四單筆滿額享回饋",
-          "limitText": null,
-          "limitPeriod": "每週",
+          "limitText": "上限40點",
+          "limitPeriod": "每月",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_showba"
         }
@@ -1097,8 +1078,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_ikea"
         }
@@ -1116,8 +1097,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_nitori"
         }
@@ -1135,8 +1116,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_dondondonki"
         }
@@ -1173,8 +1154,8 @@
           "period": "2027/1/1~2027/6/30",
           "offerText": "滿額贈桌上型抽屜螢幕架\n最高 4 %",
           "noticeText": "",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限700點",
+          "limitPeriod": "每月",
           "ratePercent": 4,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_funte"
         }
@@ -1192,8 +1173,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_life.html#lightbox_netflix"
         }
@@ -1428,9 +1409,9 @@
       ]
     },
     {
-      "name": "FunNow新戶",
+      "name": "FunNow",
       "keywords": [
-        "FunNow新戶"
+        "FunNow"
       ],
       "offers": [
         {
@@ -1441,7 +1422,7 @@
           "noticeText": "需輸入專屬優惠代碼",
           "limitText": null,
           "limitPeriod": null,
-          "ratePercent": 20,
+          "ratePercent": 7,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_funnow"
         }
       ]
@@ -1458,8 +1439,8 @@
           "period": "2027/1/1~2027/2/28",
           "offerText": "最高折抵\nNT 480 元 + 回饋 6 %",
           "noticeText": "",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限150點",
+          "limitPeriod": "每月",
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_carplus"
         }
@@ -1496,8 +1477,8 @@
           "period": "2027/1/1~2027/6/30",
           "offerText": "最高 7 %",
           "noticeText": "",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限200點",
+          "limitPeriod": "每月",
           "ratePercent": 7,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_uspacepark"
         }
@@ -1534,8 +1515,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "最高折抵\nNT 800 元 + 回饋 8 %",
           "noticeText": "",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限200點",
+          "limitPeriod": "每月",
           "ratePercent": 8,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_twdd"
         }
@@ -1553,8 +1534,8 @@
           "period": "2027/1/1~2027/6/30",
           "offerText": "最高 7 %",
           "noticeText": "",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限200點",
+          "limitPeriod": "每月",
           "ratePercent": 7,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_uspacewash"
         }
@@ -1572,8 +1553,8 @@
           "period": "2027/1/1~2027/6/30",
           "offerText": "最高享 7 %",
           "noticeText": "",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限200點",
+          "limitPeriod": "每月",
           "ratePercent": 7,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_transport.html#lightbox_ugo"
         }
@@ -1591,8 +1572,8 @@
           "period": "2026/12/31 23:00-2027/1/31 22:59",
           "offerText": "滿額最高現折\n800 日圓 + 5 %",
           "noticeText": "限LINE Pay信用卡",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限200點",
+          "limitPeriod": "每月",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_wamazing-ski"
         }
@@ -1648,8 +1629,8 @@
           "period": "2027/1/1~2027/6/30",
           "offerText": "滿額 95 折 + 回饋 4 %",
           "noticeText": "",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限300點",
+          "limitPeriod": "每月",
           "ratePercent": 4,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_verve"
         }
@@ -1686,8 +1667,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 7 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限200點",
+          "limitPeriod": "每筆",
           "ratePercent": 7,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_underarmour"
         }
@@ -1705,8 +1686,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_sport.html#lightbox_lululemon"
         }
@@ -1762,8 +1743,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋40點",
+          "limitPeriod": "每筆",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_dogcatstar"
         }
@@ -1800,8 +1781,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "最高 4 %",
           "noticeText": "單筆滿額享回饋",
-          "limitText": null,
-          "limitPeriod": "每筆",
+          "limitText": "上限150點",
+          "limitPeriod": "每月",
           "ratePercent": 4,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_petsmall"
         }
@@ -1819,8 +1800,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "5 %",
           "noticeText": "單筆滿額享回饋",
-          "limitText": null,
-          "limitPeriod": "每筆",
+          "limitText": "上限180點",
+          "limitPeriod": "每月",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_gooddoglife"
         }
@@ -1857,8 +1838,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋30點",
+          "limitPeriod": "每筆",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_litomon"
         }
@@ -1876,8 +1857,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋30點",
+          "limitPeriod": "每筆",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_heromamapet"
         }
@@ -1895,8 +1876,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 5 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋30點",
+          "limitPeriod": "每筆",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_ladynpet"
         }
@@ -1914,8 +1895,8 @@
           "period": "2027/01/01~2027/12/31",
           "offerText": "最高 8 %",
           "noticeText": "限綁定卡片並使用LINE Pay支付",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋360點",
+          "limitPeriod": "每筆",
           "ratePercent": 8,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_pet.html#lightbox_petstimes"
         }
@@ -1952,8 +1933,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "最高 18 %",
           "noticeText": "限指定網頁且輸入優惠代碼",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限1,800點",
+          "limitPeriod": "每筆",
           "ratePercent": 18,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_hotelscom"
         }
@@ -1971,8 +1952,8 @@
           "period": "2027/1/1~2027/3/31",
           "offerText": "5 %",
           "noticeText": "(每月2號、20號12:00各開放8,000名)",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限450點",
+          "limitPeriod": "活動期間",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_overseas"
         }
@@ -2020,8 +2001,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_tripcom-visa"
         }
@@ -2077,9 +2058,9 @@
           "period": "2027/2/1 -2027/4/29 22:59",
           "offerText": "滿額最高 25 % OFF + \n 8 %",
           "noticeText": "限LINE Pay信用卡",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 25,
+          "limitText": "上限2,000點",
+          "limitPeriod": "每月",
+          "ratePercent": 8,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_Wamazing"
         }
       ]
@@ -2096,8 +2077,8 @@
           "period": "2027/1/1~2027/6/30",
           "offerText": "日本代購滿額\n6 % OFF + 6 % 加碼",
           "noticeText": "2027/1輸入代碼TLPCTBCAXQ",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限2,000點",
+          "limitPeriod": "每月",
           "ratePercent": 6,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_goyokikiya"
         }
@@ -2115,8 +2096,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_liontravel"
         }
@@ -2142,25 +2123,6 @@
       ]
     },
     {
-      "name": "韓國 STARBUCKS",
-      "keywords": [
-        "韓國 STARBUCKS"
-      ],
-      "offers": [
-        {
-          "categoryId": "travel",
-          "categoryName": "脆自遊",
-          "period": "",
-          "offerText": "最高 30 %",
-          "noticeText": "",
-          "limitText": null,
-          "limitPeriod": null,
-          "ratePercent": 30,
-          "detailUrl": "https://web-tw-pay.line.me/cms/event/template1.3/d864c805-feec-4ffb-a565-320176e01595"
-        }
-      ]
-    },
-    {
       "name": "韓國新世界百貨",
       "keywords": [
         "韓國新世界百貨"
@@ -2172,8 +2134,8 @@
           "period": "2027/01/01~2027/03/31",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_shinsegae"
         }
@@ -2191,8 +2153,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "團體旅遊最高 15 %",
           "noticeText": "限指定網頁且輸入優惠代碼",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限1,000點",
+          "limitPeriod": "每筆",
           "ratePercent": 15,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_kkday"
         }
@@ -2210,8 +2172,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 10 %",
           "noticeText": "限以LINE Pay JCB卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋200點",
+          "limitPeriod": "每季",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_tigerairtw"
         }
@@ -2229,8 +2191,8 @@
           "period": "2027/01/01~2027/06/30",
           "offerText": "最高 5 %",
           "noticeText": "限以LINE Pay VISA卡支付\n每月2號中午12:00開放登錄",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "最高回饋100點",
+          "limitPeriod": "每季",
           "ratePercent": 5,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_airbnb"
         }
@@ -2248,8 +2210,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "最高 20 %",
           "noticeText": "",
-          "limitText": null,
-          "limitPeriod": null,
+          "limitText": "上限500點",
+          "limitPeriod": "每月",
           "ratePercent": 20,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_aircool"
         }
@@ -2286,8 +2248,8 @@
           "period": "2027/1/1~2027/12/31",
           "offerText": "10 %",
           "noticeText": "單筆滿額享回饋",
-          "limitText": null,
-          "limitPeriod": "每筆",
+          "limitText": "上限500點",
+          "limitPeriod": "每月",
           "ratePercent": 10,
           "detailUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_npcPowerExpress"
         }

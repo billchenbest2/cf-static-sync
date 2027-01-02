@@ -716,6 +716,30 @@ describe('crawler parsers — repo data invariants', () => {
     assert.equal(merged.merchants.length, 1);
   });
 
+  it('ctbc: lightbox caps, paused templates and new-customer headline rates', () => {
+    const card = (n, main, id) => `<li class="card-list__item"><img alt="${n}"><h2 class="card__title">${n}享</h2><p class="card__main">${main}</p><p class="card__text"></p><a href="#lightbox_${id}">詳情</a></li>`;
+    const box = (id, title, body) => `<dialog id="lightbox_${id}"><p class="lightbox__date">活動期間：2027/1/1~2027/6/30</p><h3>${title}</h3><p>${body}</p></dialog>`;
+    const html = '<body class="page-food"><ul>'
+      + card('星巴克', '5%', 'a') + card('FunNow', '最高7%、新戶最高20%', 'b') + card('MAC', '5%', 'c')
+      + '<template id="paused-x">' + card('Paused', '30%', 'd') + '</template>'
+      + '<template>' + card('Kept', '4%', 'e') + '</template></ul>'
+      + box('a', '星巴克 享5%', '限VISA卡別，每季需登錄，活動期間每季每戶最高回饋100點，每月限量登錄8,000名')
+      + box('b', 'FunNow 最高享7%、新戶最高享20%', '加碼6%回饋無上限')
+      + box('c', 'MAC 享5%', '（含1%，LA MER單筆最高300點、雅詩蘭黛單筆最高200點、其餘品牌單筆最高150點）')
+      + box('e', 'Kept 享4%', '加碼3%每人每月上限1,000點')
+      + '</body>';
+    const out = parseCtbcLinepayHtml(html, 'https://x/page_food.html');
+    const get = (n) => out.merchants.find((m) => m.name === n)?.offers[0];
+    assert.equal(get('Paused'), undefined);
+    assert.equal(get('星巴克').limitText, '最高回饋100點');
+    assert.equal(get('星巴克').limitPeriod, '每季');
+    assert.equal(get('FunNow').ratePercent, 7);
+    assert.equal(get('MAC').limitText, '最高150點');
+    assert.equal(get('MAC').limitPeriod, '每筆');
+    assert.equal(get('Kept').limitText, '上限1,000點');
+    assert.equal(get('Kept').limitPeriod, '每月');
+  });
+
   it('ctbc: real LINE Pay pages with WAF scripts are not treated as challenge-only', () => {
     const html = '<script src="/4QbVtADbnLVIc/x.js" r="m"></script><li class="card-list__item"><h2 class="card__title">foodpanda享</h2></li>';
     assert.equal(isCtbcBotChallengeHtml(html), false);

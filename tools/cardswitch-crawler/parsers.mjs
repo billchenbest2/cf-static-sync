@@ -786,6 +786,76 @@ function ctbcLinepayCategoryFromHtml(html, sourceUrl) {
   return CTBC_LINEPAY_PAGE_CATEGORIES[fromBody || fromUrl] || { id: fromBody || fromUrl || 'unknown', name: fromBody || fromUrl || '' };
 }
 
+const CTBC_CAP_RE = /(最高(?:回饋|限得|可得)?|(?:回饋)?上限)\s*(?:為|：|:)?\s*(\d{1,3}(?:,\d{3})+|\d+)\s*點/g;
+
+function ctbcCapPeriodFromContext(ctx) {
+  if (/每季/.test(ctx)) return '每季';
+  if (/每月|單月|當月/.test(ctx)) return '每月';
+  if (/每週/.test(ctx)) return '每週';
+  if (/每日/.test(ctx)) return '每日';
+  if (/每筆|單筆/.test(ctx)) return '每筆';
+  if (/活動期間|每人|每戶|每歸戶|帳號/.test(ctx)) return '活動期間';
+  return null;
+}
+
+/** Cap from a table whose row matches the offer rate (e.g. Hotels.com, Klook). */
+function extractCtbcTableCap(block, rate) {
+  if (rate == null) return null;
+  for (const t of String(block || '').matchAll(/<table[\s\S]*?<\/table>/gi)) {
+    const heads = [...t[0].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/gi)].map((m) => normalizeText(m[1]));
+    const col = heads.findIndex((h) => /上限/.test(h));
+    if (col < 0) continue;
+    for (const row of t[0].matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)) {
+      const cells = [...row[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((m) => normalizeText(m[1]));
+      if (!cells.some((c, i) => i !== col && extractMaxPercent(c) === rate)) continue;
+      const cell = cells[col] || '';
+      const num = (cell.match(/(?:上限\s*)?(\d{1,3}(?:,\d{3})+|\d+)\s*點/) || cell.match(/^(\d{1,3}(?:,\d{3})+|\d+)/) || [])[1];
+      if (num) return { limitText: `上限${num}點`, limitPeriod: '每筆' };
+    }
+  }
+  return null;
+}
+
+const sentence0 = (before) => before.split(/[。；;\n]/).pop();
+
+export function extractCtbcLightboxCap(block, name = '', rate = null, title = '') {
+  if (rate == null || /抽點|抽獎/.test(title)) return null;
+  const fromTable = extractCtbcTableCap(block, rate);
+  if (fromTable) return fromTable;
+  const text = normalizeText(String(block || '').replace(/<\/(p|li|div|h\d|tr|td)>/gi, '\n'));
+  const key = String(name).replace(/\s+/g, '').toLowerCase();
+
+  // Per-brand caps: "LA MER單筆最高300點、雅詩蘭黛單筆最高200點、其餘品牌單筆最高150點"
+  const brands = [...text.matchAll(/([^，,、（(於]{1,20}?)單筆最高(?:限得)?\s*([\d,]+)\s*點/g)];
+  const rest = brands.find((b) => /其餘|其他/.test(b[1]));
+  if (rest) {
+    const hit = brands.find((b) => b[1].replace(/\s+/g, '').toLowerCase() === key) || rest;
+    return { limitText: `最高${hit[2]}點`, limitPeriod: '每筆' };
+  }
+
+  for (const m of text.matchAll(CTBC_CAP_RE)) {
+    const before = text.slice(Math.max(0, m.index - 60), m.index);
+    const clause = before.split(/[，,。；;\n（(、]/).pop();
+    if (/總|全站|限量|活動總/.test(clause)) continue;
+    const bonus = [...sentence0(before).matchAll(/加碼\s*(?:LINE POINTS)?\s*(\d+(?:\.\d+)?)\s*%/g)].pop();
+    if (bonus && rate - Number(bonus[1]) > 3) continue; // cap belongs to a minor sub-offer
+    const sentence = sentence0(before);
+    const limitPeriod = ctbcCapPeriodFromContext(clause)
+      || (/單筆/.test(sentence) ? '每筆' : null)
+      || (/活動期間/.test(text.slice(m.index, m.index + 400)) && /帳號/.test(text.slice(m.index, m.index + 400)) ? '活動期間' : null);
+    if (!limitPeriod) continue;
+    return { limitText: `${/上限/.test(m[1]) ? '上限' : '最高回饋'}${m[2]}點`, limitPeriod };
+  }
+  return null;
+}
+
+/** Prefer the general rate when a headline also advertises a new-customer rate. */
+function extractCtbcGeneralPercent(text) {
+  const s = String(text || '').replace(/\d+(?:\.\d+)?\s*%\s*OFF/gi, '');
+  const general = extractMaxPercent(s.replace(/新(?:戶|客|會員)[^、，,；;]{0,8}?\d+(?:\.\d+)?\s*%/g, ''));
+  return general != null ? general : extractMaxPercent(s);
+}
+
 function parseCtbcLinepayLightboxes(html) {
   const byId = new Map();
   const byName = new Map();
@@ -799,20 +869,22 @@ function parseCtbcLinepayLightboxes(html) {
     const period = normalizeCtbcOfferPeriod(dateText.replace(/^活動期間\s*[:：]\s*/, ''));
     const title = normalizeText((block.match(/<h3[^>]*>([\s\S]*?)<\/h3>/i) || [])[1] || '');
     const name = title.replace(/\s*享[\s\S]*$/, '').trim();
-    const info = { id, period, name, title };
+    const info = { id, period, name, title, block };
     byId.set(id, info);
     if (name && !byName.has(name)) byName.set(name, info);
   }
   return { byId, byName };
 }
 
-function parseCtbcLinepayCardHtml(html, sourceUrl = '') {
+function parseCtbcLinepayCardHtml(rawHtml, sourceUrl = '') {
+  // Offers parked in <template id="paused-..."> are not shown on the official page.
+  const html = String(rawHtml || '').replace(/<template[^>]*\bid=["']paused[^"']*["'][^>]*>[\s\S]*?<\/template>/gi, '');
   const category = ctbcLinepayCategoryFromHtml(html, sourceUrl);
   const boxes = parseCtbcLinepayLightboxes(html);
   const merchantMap = new Map();
   const items = String(html || '').split(/<li[^>]*class=["'][^"']*card-list__item[^"']*["']/i).slice(1);
   for (const item of items) {
-    const name =
+    let name =
       normalizeText((item.match(/<img[^>]*alt=["']([^"']+)["']/i) || [])[1] || '') ||
       normalizeText((item.match(/card__title[^>]*>([\s\S]*?)<\/h2>/i) || [])[1] || '').replace(/享$/, '');
     if (!name) continue;
@@ -828,7 +900,9 @@ function parseCtbcLinepayCardHtml(html, sourceUrl = '') {
     } else {
       detailUrl = resolveCtbcLinepayDetailUrl(href, sourceUrl);
     }
-    const ratePercent = extractMaxPercent(offerText + ' ' + (box?.title || ''));
+    const ratePercent = extractCtbcGeneralPercent(offerText + '、' + (box?.title || ''));
+    if (name.endsWith('新戶') && ratePercent !== extractMaxPercent(offerText)) name = name.slice(0, -2).trim();
+    const cap = box ? extractCtbcLightboxCap(box.block, name, ratePercent, box.title) : null;
     const entry = merchantMap.get(name) || { name, keywords: [name], offers: [] };
     const offer = {
       categoryId: category.id,
@@ -836,8 +910,8 @@ function parseCtbcLinepayCardHtml(html, sourceUrl = '') {
       period,
       offerText,
       noticeText,
-      limitText: extractLimitText(noticeText + '\n' + offerText),
-      limitPeriod: extractLimitPeriod(noticeText + '\n' + offerText),
+      limitText: extractLimitText(noticeText + '\n' + offerText) || cap?.limitText || null,
+      limitPeriod: (!extractLimitText(noticeText + '\n' + offerText) && cap?.limitPeriod) || extractLimitPeriod(noticeText + '\n' + offerText),
       ratePercent,
     };
     if (detailUrl) offer.detailUrl = detailUrl;

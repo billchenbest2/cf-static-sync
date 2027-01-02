@@ -1,6 +1,10 @@
 {
-  "updatedAt": "2026-12-05T00:58:48.858Z",
+  "updatedAt": "2027-01-02T02:30:00.000Z",
   "designated_channels": [
+    "麥當勞",
+    "肯德基",
+    "摩斯漢堡",
+    "漢堡王",
     "王品集團",
     "三商集團",
     "輕井澤集團",
@@ -8,19 +12,7 @@
     "築間",
     "春水堂",
     "壽司郎",
-    "爭鮮",
-    "八方雲集",
-    "麥當勞",
-    "肯德基",
-    "摩斯漢堡",
-    "漢堡王",
     "星巴克",
-    "路易莎",
-    "cama",
-    "50嵐",
-    "得正",
-    "麻古茶坊",
-    "可不可熟成紅茶",
     "屈臣氏",
     "寶雅",
     "唐吉訶德",
@@ -29,17 +21,17 @@
     "丁丁",
     "佑全",
     "躍獅",
+    "摩曼頓",
+    "鞋全家福",
     "IKEA",
     "Hola",
+    "特力屋",
     "小北百貨",
     "汪喵星球",
     "東森寵物",
     "咕咕G",
     "魚中魚",
-    "寵物公園",
-    "迪卡儂",
-    "鞋全家福",
-    "摩曼頓"
+    "寵物公園"
   ],
   "ip_bonus_channels": [],
   "rewards": [
@@ -59,25 +51,34 @@
       "item": "國內LINE Pay最高",
       "min_spend": 100,
       "rate": 1,
-      "cap": 200
+      "cap": 600,
+      "period_start": "2027-01-01",
+      "period_end": "2027-06-30",
+      "requires_autopay": true,
+      "requires_login": true
     },
     {
       "item": "偶數日LINE Pay指定通路",
       "min_spend": 100,
       "rate": 5,
-      "cap": 150,
-      "full_notice": "10月回饋於115/10/14 06:30額滿",
-      "full_month": 10,
-      "period_start": "2026-07-01",
-      "period_end": "2026-12-31"
+      "cap": 100,
+      "period_start": "2027-01-01",
+      "period_end": "2027-06-30"
     },
     {
       "item": "新戶LINE Pay加碼",
-      "min_spend": 100,
-      "rate": 4,
-      "cap": 300,
-      "period_start": "2026-07-01",
-      "period_end": "2026-12-31"
+      "min_spend": 0,
+      "rate": 6,
+      "cap": 600,
+      "period_start": "2027-01-01",
+      "period_end": "2027-06-30",
+      "approval_start": "2027-01",
+      "approval_end": "2027-07",
+      "legacy": {
+        "min_spend": 100,
+        "rate": 4,
+        "cap": 300
+      }
     },
     {
       "item": "萊爾富超商現折",
@@ -85,22 +86,36 @@
       "min_spend": 0,
       "rate": 5,
       "cap": null,
-      "period_start": "2026-07-01",
-      "period_end": "2026-12-31",
+      "period_start": "2027-01-01",
+      "period_end": "2027-06-30",
       "channels": [
         "萊爾富"
       ]
     },
     {
-      "item": "新戶保費加碼",
-      "kind": "insurance_bonus",
-      "min_spend": 0,
-      "rate": 1,
-      "cap": 1000,
-      "headline_rate": 2,
-      "period_start": "2026-07-01",
-      "period_end": "2026-12-31",
-      "requires_new_customer": true,
+      "item": "首繳保費加碼",
+      "kind": "insurance_tiered",
+      "min_spend": 10000,
+      "rate": 1.2,
+      "cap": 600,
+      "headline_rate": 2.2,
+      "tiers": [
+        {
+          "min_spend": 10000,
+          "points": 100
+        },
+        {
+          "min_spend": 30000,
+          "points": 330
+        },
+        {
+          "min_spend": 50000,
+          "points": 600
+        }
+      ],
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "requires_new_customer": false,
       "requires_login": true
     }
   ]
